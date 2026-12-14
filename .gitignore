@@ -7,3 +7,5 @@ __pycache__
 .DS_Store
 ZIP_EXCLUDE.txt
 *.zip
+qr-*.png
+qr-*.jpg

@@ -1,0 +1,2292 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F3EC">
+<title>大阪 · 京都 八日 · Travel Book</title>
+<style>
+ :root{
+  --bg:#F6F3EC; --panel:#FFFFFF; --panel2:#FBF8F0;
+  --ink:#211E1A; --ink2:#585349; --ink3:#8D8777;
+  --line:#E6E0D0; --accent:#B5622E; --accent-bg:#F1E3D6;
+  --star:#B5622E; --tk:#8D8777;
+  --land:#E9E4CE; --land-line:#CFC79F;
+  --r2:#3E8E86; --r3:#8B5FA3;
+  --sky-top:#CFE7EE; --sky-bottom:#FBE0C3; --scene-fig:#5B4A63; --scene-sun:#F6B35C; --scene-moon:#F3ECD9;
+  --shadow:0 1px 2px rgba(30,25,15,.05), 0 8px 22px rgba(30,25,15,.06);
+ }
+ @media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+   --bg:#181613; --panel:#211E1A; --panel2:#252119;
+   --ink:#F1EDE3; --ink2:#C9C3B4; --ink3:#8D8777;
+   --line:#3A3529; --accent:#E08A55; --accent-bg:#3A2A1C;
+   --star:#E08A55; --tk:#8D8777;
+   --land:#2B2A20; --land-line:#453F2C;
+   --r2:#6FBBB2; --r3:#B98FD1;
+   --sky-top:#1D1830; --sky-bottom:#453655; --scene-fig:#120D1A; --scene-moon:#F3ECD9;
+   --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 22px rgba(0,0,0,.35);
+  }
+ }
+ :root[data-theme="dark"]{
+  --bg:#181613; --panel:#211E1A; --panel2:#252119;
+  --ink:#F1EDE3; --ink2:#C9C3B4; --ink3:#8D8777;
+  --line:#3A3529; --accent:#E08A55; --accent-bg:#3A2A1C;
+  --star:#E08A55; --tk:#8D8777;
+  --land:#2B2A20; --land-line:#453F2C;
+  --r2:#6FBBB2; --r3:#B98FD1;
+  --sky-top:#1D1830; --sky-bottom:#453655; --scene-fig:#120D1A; --scene-moon:#F3ECD9;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 22px rgba(0,0,0,.35);
+ }
+ *{box-sizing:border-box;}
+ body{margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:15.5px; line-height:1.6; -webkit-font-smoothing:antialiased;}
+ .wrap{max-width:640px; margin:0 auto; padding:0 0 60px;}
+ a{color:inherit;}
+ h1,h2,h3{margin:0; text-wrap:balance;}
+
+ /* ---- hero ---- */
+ /* ---- hero scene 插画 ---- */
+ .hero-scene{margin:0; line-height:0;}
+ .hero-scene svg{display:block; width:100%; height:auto;}
+ .scene-cloud{fill:#FFFFFF; opacity:.7;}
+ .scene-ridge{fill:var(--scene-fig); opacity:.3;}
+ .scene-fig{fill:var(--scene-fig);}
+ .scene-fig line{stroke:var(--scene-fig); stroke-width:2;}
+ .scene-torii path,.scene-torii rect{fill:var(--scene-fig);}
+ .sun-ico{fill:var(--scene-sun);}
+ .moon-ico{fill:var(--scene-moon); display:none;}
+ .star-ico{fill:var(--scene-moon); opacity:.8; display:none;}
+ @media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .sun-ico{display:none;}
+  :root:not([data-theme="light"]) .moon-ico,:root:not([data-theme="light"]) .star-ico{display:block;}
+  :root:not([data-theme="light"]) .scene-cloud{opacity:.15;}
+ }
+ :root[data-theme="dark"] .sun-ico{display:none;}
+ :root[data-theme="dark"] .moon-ico,:root[data-theme="dark"] .star-ico{display:block;}
+ :root[data-theme="dark"] .scene-cloud{opacity:.15;}
+
+ .hero{padding:28px 18px 18px;}
+ .hero .eyebrow{font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--accent); text-transform:uppercase;}
+ .hero h1{font-size:26px; font-weight:800; margin-top:6px;}
+ .hero .meta{margin-top:6px; font-size:13px; color:var(--ink2);}
+ .badges{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px;}
+ .badge{font-size:12px; padding:4px 9px; border-radius:99px; background:var(--panel2); border:1px solid var(--line); color:var(--ink2);}
+ .badge.ok{color:var(--accent); border-color:var(--accent-bg); background:var(--accent-bg);}
+
+ /* ---- NOW card ---- */
+ .now{margin:0 18px 18px; padding:16px 16px 14px; background:var(--panel); border:1px solid var(--line);
+  border-radius:14px; box-shadow:var(--shadow);}
+ .now .tag{display:flex; align-items:center; gap:7px; font-size:11.5px; font-weight:700; letter-spacing:.08em;
+  color:var(--accent); text-transform:uppercase;}
+ .now .dot{width:7px; height:7px; border-radius:50%; background:var(--accent); animation:pulse 1.6s infinite;}
+ @keyframes pulse{0%,100%{opacity:1;} 50%{opacity:.35;}}
+ .now .title{font-size:17px; font-weight:700; margin-top:8px;}
+ .now .sub{font-size:12.5px; color:var(--ink3); margin-top:2px;}
+ .now .cd{font-variant-numeric:tabular-nums; font-size:22px; font-weight:800; margin-top:10px; letter-spacing:.01em;}
+ .now .todo-link{display:block; margin-top:10px; padding-top:10px; border-top:1px dashed var(--line);
+  font-size:12.5px; color:var(--ink2); text-decoration:none;}
+ .now .todo-link b{color:var(--accent);}
+
+ /* ---- sticky nav ---- */
+ .nav{position:sticky; top:0; z-index:10; display:flex; gap:14px; overflow-x:auto;
+  padding:10px 18px; background:var(--bg); border-bottom:1px solid var(--line); font-size:13px;}
+ .nav a{white-space:nowrap; text-decoration:none; color:var(--ink2); font-weight:600;}
+
+ section{padding:22px 18px 4px;}
+ .sec{font-size:18px; font-weight:800; margin-bottom:12px; display:flex; align-items:baseline; gap:8px;}
+ .sec-sub{font-size:12.5px; color:var(--ink3); margin:-8px 0 14px;}
+
+ /* ---- overview ---- */
+ .route-fig{margin:0;}
+ .route-svg{width:100%; height:auto; display:block; background:var(--panel); border:1px solid var(--line);
+  border-radius:14px; padding:10px; box-shadow:var(--shadow);}
+ .route-svg .land{fill:var(--land); stroke:var(--land-line); stroke-width:2;}
+ .route-svg .lake{fill:var(--sky-top); opacity:.55; stroke:var(--land-line); stroke-width:1;}
+ .route-svg .compass line,.route-svg .compass path{stroke:var(--ink3); fill:var(--ink3);}
+ .route-svg .compass text{font-size:11px; font-weight:700; fill:var(--ink3);}
+ .route-svg .flight-ln{stroke:currentColor; stroke-width:1.6; stroke-dasharray:1 5; opacity:.5; fill:none;}
+ .route-svg .flight-lbl{font-size:9.5px; fill:currentColor; opacity:.6;}
+ .route-svg .route{fill:none; stroke-width:3; stroke-linecap:round;}
+ .route-svg .route.r1{stroke:var(--accent);}
+ .route-svg .route.r2{stroke:var(--r2);}
+ .route-svg .route.r3{stroke:var(--r3);}
+ .route-svg .node-halo{fill:var(--panel); opacity:.92;}
+ .route-svg .node{fill:var(--accent);}
+ .route-svg .node.r2{fill:var(--r2);}
+ .route-svg .node-ring{fill:none; stroke:var(--accent); stroke-width:1.5; opacity:.4;}
+ .route-svg .node-day{fill:currentColor; opacity:.6;}
+ .route-svg .node-name{font-size:13px; font-weight:700; fill:currentColor;}
+ .route-svg .node-meta{font-size:9.5px; fill:currentColor; opacity:.65;}
+ .route-fig figcaption{margin-top:10px; font-size:11.5px; color:var(--ink3); line-height:1.6;}
+ .legend{margin-top:12px; display:flex; flex-direction:column; gap:7px; font-size:12.5px; color:var(--ink2);}
+ .legend .ln{display:inline-block; width:18px; height:0; border-top:3px solid var(--accent); margin-right:8px; vertical-align:2px;}
+ .legend .ln.r2{border-top-color:var(--r2);}
+ .legend .ln.r3{border-top-color:var(--r3);}
+ .legend .ln.flight{border-top:0; border-bottom:2px dashed var(--ink3); height:1px; opacity:.7;}
+
+ /* ---- cards (flights) ---- */
+ .card{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 16px;
+  box-shadow:var(--shadow); margin-bottom:10px;}
+ .flight .rt{display:flex; justify-content:space-between; align-items:baseline; font-size:15px; font-weight:700;}
+ .flight .det{font-size:12.5px; color:var(--ink2); margin-top:4px;}
+
+ /* ---- day cards ---- */
+ .card.day{padding:0; overflow:hidden;}
+ .day-head{display:flex; align-items:center; gap:12px; padding:14px 16px; cursor:pointer; user-select:none;}
+ .day-num{display:flex; flex-direction:column; align-items:center; line-height:1.1; flex:none;}
+ .day-num .d{font-size:17px; font-weight:800;}
+ .day-num .w{font-size:10.5px; color:var(--ink3);}
+ .day-title{font-size:14.5px; font-weight:700;}
+ .day-route{font-size:12px; color:var(--ink3); margin-top:2px;}
+ .day-toggle{margin-left:auto; flex:none; width:22px; height:22px; display:flex; align-items:center;
+  justify-content:center; color:var(--ink3); font-size:13px; transition:transform .2s;}
+ .card.day.collapsed .day-toggle{transform:rotate(-90deg);}
+ .card.day.collapsed .daymap,.card.day.collapsed .day-body{display:none;}
+
+ .daymap-bar{display:flex; align-items:center; gap:10px; padding:0 16px 10px; flex-wrap:wrap;}
+ .dm-toggle{font-size:12px; font-weight:600; color:var(--accent); background:var(--accent-bg); border:0;
+  border-radius:99px; padding:5px 11px; cursor:pointer;}
+ .dm-note{font-size:11.5px; color:var(--ink3);}
+ .dm-go{margin-left:auto; font-size:12px; color:var(--ink2); text-decoration:none;}
+ .dm-frame{display:block;}
+ .dm-frame iframe{width:100%; height:220px; border:0; display:block;}
+
+ .day-body{padding:4px 16px 14px; border-top:1px solid var(--line);}
+ .tl{display:flex; gap:12px; padding:10px 0; border-bottom:1px dashed var(--line);}
+ .tl:last-child{border-bottom:0;}
+ .tl .t{flex:none; width:42px; font-size:12px; font-weight:700; color:var(--ink3); padding-top:1px;}
+ .tl .tx{font-size:13.5px;}
+ .tl small{display:block; margin-top:3px; font-size:12px; color:var(--ink2); line-height:1.55;}
+ .tl-gap{display:flex; align-items:center; gap:12px; padding:3px 0;}
+ .tl-gap .gt{flex:none; width:42px; display:flex; justify-content:center;}
+ .tl-gap .gt::before{content:''; width:1px; height:18px; background:var(--line);}
+ .tl-gap .chip{font-size:11px; color:var(--ink3); background:var(--panel2); border:1px solid var(--line);
+  border-radius:99px; padding:3px 11px;}
+ .pin{color:var(--accent); text-decoration:underline dotted; text-underline-offset:2px;}
+ .day-note{margin:2px 0 12px; background:var(--panel2); border:1px dashed var(--line); border-radius:12px;
+  padding:9px 12px; font-size:12px; color:var(--ink2); line-height:1.65;}
+ .day-note b{color:var(--ink);}
+ .day-note .t{display:block; font-size:11px; font-weight:700; color:var(--accent); margin-bottom:3px;}
+ .tag{display:inline-block; font-size:10.5px; font-weight:700; padding:1px 7px; border-radius:99px; margin-left:4px;}
+ .tag.star{background:var(--accent-bg); color:var(--accent);}
+ .tag.tk{background:var(--panel2); color:var(--tk); border:1px solid var(--line);}
+
+ .info-btn{font-family:inherit; font-size:11px; line-height:1; font-weight:700; color:var(--accent);
+  background:var(--accent-bg); border:0; border-radius:50%; width:17px; height:17px; padding:0;
+  margin-left:3px; cursor:pointer; vertical-align:2px;}
+ .info-btn[aria-expanded="true"]{background:var(--accent); color:var(--panel);}
+ .info-panel{margin-top:6px; padding:8px 10px; background:var(--panel2); border-radius:9px;
+  font-size:12px; line-height:1.6; color:var(--ink2);}
+ .info-panel p{margin:0;}
+
+ .tl.hotel .tx{color:var(--ink2);}
+ .tl.hotel b{color:var(--ink);}
+ .tl.hotel .sub{display:block; margin-top:3px; font-size:12px; color:var(--ink3); line-height:1.6;}
+
+ /* ---- todo ---- */
+ .prog{display:flex; align-items:center; gap:10px; margin-bottom:12px;}
+ .bar{flex:1; height:6px; border-radius:99px; background:var(--panel2); overflow:hidden;}
+ .bar i{display:block; height:100%; width:0%; background:var(--accent); transition:width .3s;}
+ .prog .n{font-size:12px; font-weight:700; color:var(--ink2); flex:none;}
+ .todo-group h3{font-size:13px; color:var(--ink3); margin:16px 0 8px;}
+ .todo-group h3:first-child{margin-top:0;}
+ .todo{display:flex; gap:10px; padding:9px 0; border-bottom:1px dashed var(--line);}
+ .todo:last-child{border-bottom:0;}
+ .box{flex:none; width:20px; height:20px; margin-top:1px; border-radius:6px; border:1.5px solid var(--line);
+  background:var(--panel); color:var(--panel); cursor:pointer; display:flex; align-items:center; justify-content:center;}
+ .box svg{width:13px; height:13px; opacity:0;}
+ .todo.done .box{background:var(--accent); border-color:var(--accent); color:var(--panel);}
+ .todo.done .box svg{opacity:1;}
+ .todo .body{flex:1; min-width:0;}
+ .todo .body .name{font-size:13.5px; font-weight:600;}
+ .todo.done .body .name{color:var(--ink3); text-decoration:line-through;}
+ .todo .det{font-size:12px; color:var(--ink2); margin-top:3px; line-height:1.55;}
+
+ /* ---- 共享待办（可选同步）---- */
+ .todo-sync-note{font-size:11.5px; color:var(--ink3); margin:2px 0 10px;}
+ .todo-sync-note.off{color:var(--tk);}
+ .todo.custom .body .name{outline:0; cursor:text; border-radius:4px; padding:1px 3px; margin:-1px -3px;}
+ .todo.custom .body .name:focus{background:var(--panel2);}
+ .todo.custom .del{flex:none; align-self:flex-start; border:0; background:none; color:var(--ink3);
+  font-size:13px; cursor:pointer; padding:2px 4px;}
+ .todo.custom .del:hover{color:var(--accent);}
+ .todo-add{display:flex; gap:8px; margin-top:10px;}
+ .todo-add input{flex:1; min-width:0; font:inherit; font-size:13px; padding:8px 10px; border-radius:9px;
+  border:1px solid var(--line); background:var(--panel2); color:var(--ink);}
+ .todo-add button{flex:none; font:inherit; font-size:13px; font-weight:600; padding:8px 14px; border-radius:9px;
+  border:0; background:var(--accent); color:#fff; cursor:pointer;}
+
+
+ /* ---- parking ---- */
+ .pk-rule{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:13px 16px;
+  box-shadow:var(--shadow); margin-bottom:14px;}
+ .pk-rule-t{font-size:13px; font-weight:700; color:var(--accent); margin-bottom:6px;}
+ .pk-rule ol{margin:0; padding-left:18px; font-size:12.5px; color:var(--ink2); line-height:1.7;}
+ .pk-rule li{margin-bottom:5px;}
+ .pk-rule li:last-child{margin-bottom:0;}
+ .pk-list{display:flex; flex-direction:column; gap:10px;}
+ .pk{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px 14px; box-shadow:var(--shadow);}
+ .pk-h{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; padding-bottom:8px; border-bottom:1px dashed var(--line);}
+ .pk-d{font-size:12px; font-weight:800; color:var(--accent);}
+ .pk-t{font-size:13px; font-weight:700;}
+ .pk-fee{margin-left:auto; font-size:11.5px; color:var(--ink3); background:var(--panel2); border:1px solid var(--line);
+  border-radius:99px; padding:2px 9px;}
+ .pk-b{padding-top:8px; display:flex; flex-direction:column; gap:6px;}
+ .pk-row{display:flex; gap:8px; font-size:12.5px; color:var(--ink2); line-height:1.6;}
+ .pk-row b{flex:none; width:52px; font-size:12px; color:var(--ink); font-weight:700;}
+ .pk-row span{flex:1; min-width:0;}
+ .pk-sum{margin-top:14px; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:13px 14px;
+  box-shadow:var(--shadow);}
+ .pk-sum-t{font-size:13px; font-weight:700; color:var(--accent); margin-bottom:8px;}
+ .pk-tb{width:100%; border-collapse:collapse; font-size:12.5px; color:var(--ink2);}
+ .pk-tb th{text-align:left; font-size:11.5px; color:var(--ink3); font-weight:700; padding:4px 0; border-bottom:1px solid var(--line);}
+ .pk-tb td{padding:6px 0; border-bottom:1px dashed var(--line); line-height:1.5;}
+ .pk-tb td:last-child{text-align:right; white-space:nowrap; padding-left:10px;}
+ .pk-tb tr.pk-total td{border-bottom:0; padding-top:8px; color:var(--ink);}
+ .pk-note{margin-top:8px; font-size:11.5px; color:var(--ink3); line-height:1.6;}
+
+ /* ---- shopping ---- */
+ .shop-list{display:flex; flex-direction:column; gap:10px;}
+ .shop{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:13px 15px; box-shadow:var(--shadow);}
+ .shop-h{display:flex; align-items:center; gap:8px; flex-wrap:wrap;}
+ .shop-tag{font-size:10.5px; font-weight:700; padding:2px 8px; border-radius:99px;
+  background:var(--accent); color:#fff;}
+ .shop-tag.alt{background:var(--r2); color:#fff;}
+ .shop-tag.dim{background:var(--panel2); color:var(--ink3); border:1px solid var(--line);}
+ .shop-n{font-size:14px; font-weight:700;}
+ .shop-meta{font-size:11.5px; color:var(--ink3); margin-top:5px;}
+ .shop-body{margin-top:8px; padding-top:8px; border-top:1px dashed var(--line);}
+ .shop-body p{margin:0 0 7px; font-size:12.5px; color:var(--ink2); line-height:1.65;}
+ .shop-body p:last-child{margin-bottom:0;}
+ .shop-guide{margin-top:14px; background:var(--panel); border:1px solid var(--line); border-radius:14px;
+  padding:13px 15px; box-shadow:var(--shadow);}
+ .shop-guide-t{font-size:13px; font-weight:700; color:var(--accent); margin-bottom:9px;}
+ .shop-tb{width:100%; border-collapse:collapse; font-size:12px; color:var(--ink2); margin-bottom:10px;}
+ .shop-tb th{text-align:left; font-size:11px; color:var(--ink3); font-weight:700; padding:4px 6px 4px 0;
+  border-bottom:1px solid var(--line); white-space:nowrap;}
+ .shop-tb td{padding:6px 6px 6px 0; border-bottom:1px dashed var(--line); line-height:1.5; vertical-align:top;}
+ .shop-tb td:first-child{min-width:80px;}
+ .shop-tb td:last-child{white-space:nowrap; text-align:right; padding-right:0;}
+ .shop-tb tr:last-child td{border-bottom:0;}
+ .shop-ul{margin:0; padding-left:17px; font-size:12.5px; color:var(--ink2); line-height:1.7;}
+ .shop-ul li{margin-bottom:6px;}
+ .shop-ul li:last-child{margin-bottom:0;}
+
+ /* ---- traffic rules ---- */
+ .tr-lights{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:12px;}
+ .tr-light{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:10px 8px 11px;
+  box-shadow:var(--shadow); text-align:center;}
+ .tr-lamp{width:30px; height:30px; border-radius:50%; margin:0 auto 7px; position:relative;}
+ .tr-lamp::after{content:""; position:absolute; inset:-4px; border-radius:50%; opacity:.18;}
+ .tr-lamp.g{background:#2E9E68;} .tr-lamp.g::after{background:#2E9E68;}
+ .tr-lamp.y{background:#E0A32B;} .tr-lamp.y::after{background:#E0A32B;}
+ .tr-lamp.r{background:#CE4B3F;} .tr-lamp.r::after{background:#CE4B3F;}
+ .tr-lamp.arrow{width:30px; height:30px; border-radius:8px; background:var(--panel2); border:1px solid var(--line);
+  color:#2E9E68; font-size:19px; font-weight:700; line-height:28px; display:flex; align-items:center; justify-content:center;}
+ .tr-lamp.blink{background:#CE4B3F; animation:trblink 1.1s steps(1,end) infinite;}
+ @keyframes trblink{0%,49%{opacity:1} 50%,100%{opacity:.22}}
+ @media (prefers-reduced-motion:reduce){ .tr-lamp.blink{animation:none;} }
+ .tr-name{font-size:12.5px; font-weight:700;}
+ .tr-jp{font-size:10.5px; color:var(--ink3); margin-top:1px;}
+ .tr-do{font-size:11.5px; color:var(--ink2); margin-top:5px; line-height:1.45;}
+
+ .tr-card{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:13px 15px;
+  box-shadow:var(--shadow); margin-bottom:10px;}
+ .tr-card-t{font-size:13px; font-weight:700; color:var(--accent); margin-bottom:8px; display:flex; gap:6px; align-items:baseline;}
+ .tr-card-t small{font-size:10.5px; color:var(--ink3); font-weight:600;}
+ .tr-ul{margin:0; padding-left:17px; font-size:12.5px; color:var(--ink2); line-height:1.7;}
+ .tr-ul li{margin-bottom:6px;}
+ .tr-ul li:last-child{margin-bottom:0;}
+ .tr-ul b{color:var(--ink);}
+ .tr-jp-quote{display:block; margin-top:3px; font-size:11.5px; color:var(--ink3); font-style:normal;}
+ .tr-tb{width:100%; border-collapse:collapse; font-size:12.5px; color:var(--ink2);}
+ .tr-tb th{text-align:left; font-size:11px; color:var(--ink3); font-weight:700; padding:4px 8px 4px 0;
+  border-bottom:1px solid var(--line); white-space:nowrap;}
+ .tr-tb td{padding:6px 8px 6px 0; border-bottom:1px dashed var(--line); line-height:1.55; vertical-align:top;}
+ .tr-tb td:first-child{white-space:nowrap; font-weight:700; color:var(--ink);}
+ .tr-tb tr:last-child td{border-bottom:0;}
+ .tr-warn{background:var(--accent-bg); border:1px solid var(--accent); border-radius:14px; padding:12px 15px;
+  font-size:12.5px; color:var(--ink2); line-height:1.7;}
+ .tr-warn b{color:var(--ink);}
+ .tr-warn .t{font-size:13px; font-weight:700; color:var(--accent); margin-bottom:6px;}
+ ul.tips{margin:0; padding-left:18px; font-size:13px; color:var(--ink2); line-height:1.8;}
+
+ /* ---- usj ---- */
+ .usj-lead{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:14px;}
+ .usj-tile{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px 14px; box-shadow:var(--shadow);}
+ .usj-tile .k{font-size:11px; color:var(--ink3); font-weight:700;}
+ .usj-tile .v{font-size:14px; font-weight:800; color:var(--accent); margin-top:4px;}
+ .usj-tile .d{font-size:11.5px; color:var(--ink2); margin-top:3px; line-height:1.55;}
+ .usj-tb{width:100%; border-collapse:collapse; font-size:12.5px; color:var(--ink2);}
+ .usj-tb th{text-align:left; font-size:11px; color:var(--ink3); font-weight:700; padding:5px 8px 5px 0;
+  border-bottom:1px solid var(--line); white-space:nowrap;}
+ .usj-tb td{padding:7px 8px 7px 0; border-bottom:1px dashed var(--line); line-height:1.55; vertical-align:top;}
+ .usj-tb td:first-child{min-width:80px; font-weight:700; color:var(--ink);}
+ .usj-tb tr:last-child td{border-bottom:0;}
+ .usj-tb tr.hi td{background:var(--accent-bg);}
+ @media (max-width:640px){ .usj-tb td:first-child{white-space:normal;} }
+ .usj-note{font-size:11.5px; color:var(--ink3); margin-top:8px; line-height:1.7;}
+ @media (max-width:640px){ .usj-lead{grid-template-columns:1fr;} }
+
+ footer{padding:24px 18px 36px; font-size:11.5px; color:var(--ink3); border-top:1px solid var(--line); margin-top:10px;}
+
+/* ---- 访问口令（可选）---- */
+.lock{position:fixed; inset:0; z-index:9999; background:var(--bg); display:flex; align-items:center; justify-content:center; padding:24px;}
+.lock.hide{display:none;}
+.lock-card{width:100%; max-width:340px; background:var(--panel); border:1px solid var(--line); border-radius:18px;
+ padding:26px 22px; box-shadow:var(--shadow); text-align:center;}
+.lock-ico{font-size:26px;}
+.lock-t{font-size:16px; font-weight:800; margin-top:8px;}
+.lock-d{font-size:12.5px; color:var(--ink3); margin-top:6px; line-height:1.6;}
+.lock-form{margin-top:16px; display:flex; flex-direction:column; gap:8px;}
+.lock-form input{border:1px solid var(--line); background:var(--panel2); color:var(--ink); border-radius:10px;
+ padding:10px 12px; font-size:14px; outline:none;}
+.lock-form input:focus{border-color:var(--accent);}
+.lock-form button{border:0; border-radius:10px; padding:10px; font-size:14px; font-weight:700;
+ background:var(--accent); color:#fff; cursor:pointer;}
+.lock-err{font-size:12px; color:#CE4B3F; min-height:16px; margin-top:2px;}
+</style>
+</head>
+<body>
+<!-- ============ 访问口令 ============
+  · 想只给特定人看：把下方 ACCESS_HASH 换成口令的 SHA-256（下方 JS 注释里有生成命令），
+    然后把本文件放任何静态托管（GitHub Pages / Vercel / Cloudflare Pages）即可。
+  · 不想要口令：把 data-lock="on" 改成 data-lock="off"。
+  · 注意：这是前端门禁，能挡住随手点开的人，但挡不住会看网页源码的人；
+    真正私密的确认号、房号不要写进这个文件。 -->
+<div class="wrap">
+
+ <!-- ============ 顶部插画头图 ============ -->
+ <!-- 手绘风格 SVG 场景，用这次目的地 2~3 个最有辨识度的地标剪影拼一幅简化插画
+    （这里是大阪城 + 五重塔 + 鸟居，换城市就换成对应的地标组合）。
+    浅色模式自动显示白天天空+太阳，深色模式自动换成夜空+月亮星星，不用额外写逻辑。 -->
+ <figure class="hero-scene">
+  <svg viewBox="0 0 800 240" role="img" aria-label="京都五重塔、大阪城与南禅寺三门剪影组成的关西冬日插画，背景是东山山峦与云层">
+   <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+     <stop offset="0%" style="stop-color:var(--sky-top)"/>
+     <stop offset="100%" style="stop-color:var(--sky-bottom)"/>
+    </linearGradient>
+   </defs>
+   <rect x="0" y="0" width="800" height="240" fill="url(#skyGrad)"/>
+
+   <!-- 云 -->
+   <g class="scene-cloud">
+    <g transform="translate(250,44)"><ellipse cx="0" cy="0" rx="26" ry="13"/><ellipse cx="22" cy="4" rx="20" ry="11"/><ellipse cx="-20" cy="5" rx="18" ry="10"/></g>
+    <g transform="translate(500,30)"><ellipse cx="0" cy="0" rx="24" ry="12"/><ellipse cx="20" cy="4" rx="18" ry="10"/><ellipse cx="-18" cy="4" rx="16" ry="9"/></g>
+    <g transform="translate(670,62)"><ellipse cx="0" cy="0" rx="22" ry="11"/><ellipse cx="18" cy="4" rx="16" ry="9"/></g>
+   </g>
+
+   <!-- 太阳（浅色模式）/ 月亮与星星（深色模式），跟随主题自动切换 -->
+   <circle class="sun-ico" cx="118" cy="52" r="28"/>
+   <g class="moon-ico">
+    <path d="M116,28 a26,26 0 1 0 2,48 a21,21 0 1 1 -2,-48 Z"/>
+   </g>
+   <g class="star-ico">
+    <circle cx="330" cy="28" r="2"/><circle cx="560" cy="22" r="1.6"/>
+    <circle cx="612" cy="44" r="2.2"/><circle cx="196" cy="20" r="1.6"/><circle cx="424" cy="58" r="1.8"/>
+   </g>
+
+   <!-- 东山远山 -->
+   <path class="scene-ridge" d="M0,176 L96,124 L186,159 L276,110 L376,164 L466,128 L566,169 L666,130 L762,164 L800,149 L800,240 L0,240 Z"/>
+
+   <!-- 京都 五重塔（东寺风格，层叠收窄） -->
+   <g class="scene-fig">
+    <rect x="152" y="180" width="74" height="32"/>
+    <rect x="159" y="157" width="60" height="25"/>
+    <rect x="166" y="137" width="46" height="22"/>
+    <rect x="173" y="119" width="32" height="20"/>
+    <rect x="180" y="103" width="18" height="18"/>
+    <line x1="189" y1="103" x2="189" y2="78"/><circle cx="189" cy="76" r="2.8"/>
+   </g>
+
+   <!-- 大阪城（阶梯状天守阁） -->
+   <g class="scene-fig">
+    <rect x="352" y="168" width="96" height="46"/>
+    <rect x="367" y="137" width="64" height="36"/>
+    <rect x="380" y="112" width="38" height="29"/>
+    <path d="M374,112 L399,94 L424,112 Z"/>
+    <line x1="399" y1="94" x2="399" y2="82"/><circle cx="399" cy="80" r="2.6"/>
+   </g>
+
+   <!-- 南禅寺三门（两层歇山顶、三开间柱列） -->
+   <g class="scene-fig">
+    <path d="M534,150 Q622,128 710,150 L710,141 Q622,120 534,141 Z"/>
+    <rect x="546" y="152" width="152" height="10"/>
+    <path d="M556,162 L548,214 L566,214 L572,162 Z"/>
+    <path d="M612,162 L608,214 L626,214 L630,162 Z"/>
+    <path d="M688,162 L680,214 L698,214 L704,162 Z"/>
+    <rect x="566" y="178" width="132" height="7"/>
+   </g>
+
+   <!-- 两侧的树，做画面边框 -->
+   <g class="scene-fig">
+    <circle cx="24" cy="176" r="38"/><circle cx="58" cy="196" r="28"/>
+    <rect x="36" y="200" width="10" height="26"/>
+    <circle cx="776" cy="180" r="36"/><circle cx="744" cy="198" r="26"/>
+    <rect x="754" y="202" width="10" height="24"/>
+   </g>
+
+   <!-- 地面 -->
+   <rect class="scene-fig" x="0" y="216" width="800" height="24"/>
+  </svg>
+ </figure>
+
+ <!-- ============ Hero ============ -->
+ <!-- 换成这次旅行的标题、日期、人数、进出机场；badges 按实际预订状态调整 -->
+ <header class="hero">
+  <div class="eyebrow">TRAVEL BOOK · 关西</div>
+  <h1>🏯 大阪 · 京都 八日</h1>
+  <div class="meta">12.17 – 12.24 · 2 人 · 广州 CAN ⇄ 大阪 KIX</div>
+  <div class="badges">
+   <span class="badge ok">✈️ CZ389 / CZ390 已订</span>
+   <span class="badge ok">🏨 酒店 7/7 晚</span>
+   <span class="badge ok">🚗 自驾 · 奇骏</span>
+   <span class="badge ok">🅿️ 停车已排 · 约 2.4 万</span>
+   <span class="badge">🎡 USJ 12/18 · 门票 + 快速券待买</span>
+   <span class="badge ok">🎫 吉卜力 12/19 已订票</span>
+  </div>
+ </header>
+
+ <!-- ============ NOW 卡片：自动倒计时到下一个行程事件 ============ -->
+ <div class="now">
+  <div class="tag"><span class="dot"></span>此刻关注 · NOW</div>
+  <div class="title" id="nowTitle">—</div>
+  <div class="sub" id="nowMeta"></div>
+  <div class="cd" id="nowCd">—</div>
+  <a class="todo-link" href="#todo" id="nowTodo">当前待办：<b>—</b></a>
+ </div>
+
+ <!-- ============ 顶部锚点导航 ============ -->
+ <nav class="nav">
+  <a href="#overview">总览</a>
+  <a href="#flights">航班</a>
+  <a href="#days">每日行程</a>
+  <a href="#parking">停车</a>
+  <a href="#rules">交规</a>
+  <a href="#shopping">买牛仔</a>
+  <a href="#usj">环球影城</a>
+  <a href="#incense">买线香</a>
+  <a href="#todo">待办清单</a>
+  <a href="#tips">贴士</a>
+ </nav>
+
+ <!-- ============ 行程总览 ============ -->
+ <!-- 这是默认应该做到的地图水准：真实地形轮廓 + 按天上色的路线 + 图例，画法见同仓库 SKILL.md 第 3 节。
+    只有资料非常简单（比如单一城市、没有跨城市移动）时才退到文字路线概述，别退到不对应
+    任何真实地方的抽象装饰图形。 -->
+ <section id="overview">
+  <h2 class="sec">🗺️ 行程总览</h2>
+  <div class="sec-sub">全程自驾（日产奇骏 · 关西机场提车）· 大阪柏典头两晚连住 → 东去爱知吉卜力公园 → 京都 3 晚（俵屋 2 + 菊水 1）→ 回大阪柏典再连住两晚 → 机场还车回国</div>
+  <figure class="route-fig">
+   <svg class="route-svg" viewBox="0 0 760 420" role="img"
+    aria-label="日本中部地图：关西机场入境，大阪住两晚，东去爱知长久手的吉卜力公园后转京都住三晚，其间往京都西郊的西芳寺与岚山，回大阪再住两晚并留一天在市内，末日从关西机场飞离">
+    <defs>
+     <marker id="rArrow1" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="var(--accent)"/>
+     </marker>
+     <marker id="rArrow2" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="var(--r2)"/>
+     </marker>
+     <marker id="rArrow3" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="var(--r3)"/>
+     </marker>
+    </defs>
+
+    <!-- 地形轮廓：大阪湾 + 纪伊半岛 + 淡路岛，简化示意，方位对得上即可 -->
+    <path class="land" d="M120,40 C210,12 350,14 452,44 C500,58 516,86 505,124
+     C497,152 470,168 455,196 C438,228 432,268 412,306 C396,336 372,362 344,374
+     C322,383 302,368 292,344 C280,314 276,286 258,262 C236,233 202,214 176,186
+     C148,156 124,124 124,90 C124,66 120,40 120,40 Z"/>
+    <!-- 淡路岛 -->
+    <path class="land" d="M96,232 C108,222 122,228 126,246 C130,266 120,286 108,292 C98,296 92,282 92,266 C92,252 92,240 96,232 Z"/>
+    <!-- 琵琶湖 -->
+    <path class="lake" d="M338,30 C356,22 372,30 376,52 C380,76 370,96 358,104 C346,112 334,104 332,84 C330,62 328,40 338,30 Z"/>
+
+    <!-- 指北针 -->
+    <g class="compass" transform="translate(60,60)">
+     <line x1="0" y1="16" x2="0" y2="-14"/>
+     <path d="M0,-14 L-5,-4 L5,-4 Z"/>
+     <text x="0" y="30" text-anchor="middle">北</text>
+    </g>
+
+    <!-- 航段：虚线代表飞机，起讫点在地图边缘之外 -->
+    <path class="flight-ln" d="M14,286 L184,248"/>
+    <text class="flight-lbl" x="14" y="314">✈ 12/17 广州 CAN 飞来</text>
+    <path class="flight-ln" d="M184,256 L14,312"/>
+    <text class="flight-lbl" x="14" y="336">✈ 12/24 飞返广州 CAN</text>
+
+    <!-- Day 1 关西机场 → 大阪（柏典） -->
+    <path class="route r1" d="M180,246 Q186,222 196,200" marker-end="url(#rArrow1)"/>
+    <!-- Day 3 大阪 → 吉卜力公园（爱知长久手，东行） -->
+    <path class="route r1" d="M206,192 Q372,150 552,106" marker-end="url(#rArrow1)"/>
+    <!-- Day 3 吉卜力公园 → 京都（西北回程） -->
+    <path class="route r1" d="M546,118 Q452,110 380,104" marker-end="url(#rArrow1)"/>
+    <!-- Day 5 京都 麸屋町 → 南禅寺（换旅馆，市区内短距离） -->
+    <path class="route r2" d="M370,112 Q388,124 398,140" marker-end="url(#rArrow2)"/>
+    <!-- Day 6 京都 → 西芳寺（西郊） -->
+    <path class="route r2" d="M392,142 Q356,164 322,184" marker-end="url(#rArrow2)"/>
+    <!-- Day 6 西芳寺 → 岚山 → 大阪（往西南回程） -->
+    <path class="route r2" d="M318,194 Q268,208 214,202" marker-end="url(#rArrow2)"/>
+    <!-- Day 7 12/23 大阪市内：车停在柏典不动，只画一小圈市内移动（今昔馆 / 新世界） -->
+    <path class="route r3" d="M204,188 Q212,180 220,172" marker-end="url(#rArrow3)"/>
+    <!-- Day 8 大阪 → 关西机场 → 飞离 -->
+    <path class="route r3" d="M196,204 Q192,240 190,266" marker-end="url(#rArrow3)"/>
+
+    <!-- 大阪：入境，住 2 晚 -->
+    <circle class="node-halo" cx="200" cy="196" r="15"/>
+    <circle class="node-ring" cx="200" cy="196" r="13"/>
+    <circle class="node r1" cx="200" cy="196" r="7"/>
+    <text class="node-name" x="200" y="158" text-anchor="middle">大阪</text>
+    <text class="node-meta" x="200" y="140" text-anchor="middle">Day 1–3 / 6–8 · 夜 1–2 / 6–7</text>
+    
+
+    <!-- 京都：住 3 晚 -->
+    <circle class="node-halo" cx="372" cy="110" r="15"/>
+    <circle class="node-ring" cx="372" cy="110" r="13"/>
+    <circle class="node r1" cx="372" cy="110" r="7"/>
+    <text class="node-name" x="392" y="96" text-anchor="start">京都</text>
+    <text class="node-meta" x="392" y="110" text-anchor="start">Day 3–6 · 夜 3–5</text>
+
+    <!-- 南禅寺（菊水）：同属京都，标小点 -->
+    <circle class="node-halo" cx="400" cy="140" r="9"/>
+    <circle class="node node-day r2" cx="400" cy="140" r="5"/>
+    <text class="node-name" x="410" y="132" text-anchor="start">南禅寺 · 菊水</text>
+
+    <!-- 西芳寺（苔寺）+ 岚山：Day 6 京都西郊 -->
+    <circle class="node-halo" cx="324" cy="188" r="10"/>
+    <circle class="node node-day r2" cx="324" cy="188" r="6"/>
+    <text class="node-name" x="336" y="180" text-anchor="start">西芳寺 · 苔寺</text>
+    <text class="node-meta" x="336" y="194" text-anchor="start">Day 6 · 岚山同线</text>
+
+    <!-- 吉卜力公园（爱知长久手）：Day 3 东行 -->
+    <circle class="node-halo" cx="556" cy="102" r="10"/>
+    <circle class="node node-day r1" cx="556" cy="102" r="6"/>
+    <text class="node-name" x="568" y="98" text-anchor="start">吉卜力公园</text>
+    <text class="node-meta" x="568" y="112" text-anchor="start">Day 3 · 爱知长久手</text>
+
+    <!-- 大阪市内（Day 7 留白）：同属大阪，标小点 -->
+    <circle class="node-halo" cx="224" cy="168" r="9"/>
+    <circle class="node node-day r3" cx="224" cy="168" r="5"/>
+    <text class="node-name" x="236" y="164" text-anchor="start">今昔馆 · 新世界</text>
+    <text class="node-meta" x="236" y="178" text-anchor="start">Day 7 · 市内</text>
+
+    <!-- 关西机场 -->
+    <circle class="node-halo" cx="188" cy="272" r="10"/>
+    <circle class="node node-day" cx="188" cy="272" r="6"/>
+    <text class="node-name" x="156" y="298" text-anchor="end">关西机场</text>
+   </svg>
+   <figcaption>地形为简化示意，不代表精确测绘边界；实际换乘与路线请以当天的 Google Maps 导航为准。</figcaption>
+  </figure>
+  <div class="legend">
+   <div><span class="ln flight"></span>飞行段 · 12/17 CAN→KIX / 12/24 KIX→CAN（已订）</div>
+   <div><span class="ln r1"></span>Day 1 · 12/17 关西机场 → 大阪 · 自驾约 50 分钟</div>
+   <div><span class="ln r1"></span>Day 3 · 12/19 大阪 → 吉卜力公园（爱知）→ 京都 · 自驾约 3 小时 20 分 · 中途養老 SA / 草津 PA 各歇一次</div>
+   <div><span class="ln r2"></span>Day 4 · 12/20 东山一线（清水寺 → 松荣堂 → 鸠居堂 → 建仁寺）· 车停麸屋町不动，全程打车 + 步行</div>
+   <div><span class="ln r2"></span>Day 5 · 12/21 麸屋町 → 南禅寺 换旅馆 · 自驾约 15 分钟</div>
+   <div><span class="ln r2"></span>Day 6 · 12/22 南禅寺 → 西芳寺 → 岚山 → 大阪 · 自驾约 1 小时</div>
+   <div><span class="ln r3"></span>Day 7 · 12/23 大阪市内（今昔馆 · 新世界）· 车停在柏典不动</div>
+   <div><span class="ln r3"></span>Day 8 · 12/24 大阪 → 伏见 · 宇治 → 关西机场（还车）· CZ390 15:40 起飞</div>
+  </div>
+ </section>
+
+ <!-- ============ 航班卡片 ============ -->
+ <!-- 确认号等隐私信息不要写在这里——如果这个页面会公开分享的话，只写「见邮件」 -->
+ <section id="flights">
+  <h2 class="sec">✈️ 航班</h2>
+  <div class="card flight">
+   <div class="rt"><span>CAN → KIX</span><span>12/17</span></div>
+   <div class="det">CZ 389 · 09:40–14:10（当地）· 2 人 · 广州白云 T2 → 大阪关西 T1 · 确认号见邮件</div>
+  </div>
+  <div class="card flight">
+   <div class="rt"><span>KIX → CAN</span><span>12/24</span></div>
+   <div class="det">CZ 390 · 15:40 起飞（当地）· 2 人 · 大阪关西 T1 → 广州白云 T2 · 确认号见邮件</div>
+  </div>
+  <div class="card flight">
+   <div class="rt"><span>🚗 租车 · 日产奇骏</span><span>12/17–12/24</span></div>
+   <div class="det">Bekobe（ベコベ）车行 · 关西机场店提车 · 还车同店 · 具体提车时间按落地后联系车行确认</div>
+  </div>
+ </section>
+
+ <!-- ============ 每日行程 ============ -->
+ <!-- 下面这张 Day 卡演示了四种已内置的交互：
+    1) .pin      —— 点地名跳 Google 地图导航
+    2) .info-btn/.info-panel —— 点 ⓘ 展开地点简介
+    3) .dm-toggle/.dm-frame —— 点按钮展开当天完整路线地图
+    4) .day-toggle   —— 点标题栏折叠/展开整卡（某天过去后可以加 collapsed class）
+    复制这张卡改成自己的天数即可，事件时间要跟下面 EVENTS 数组、地图 query 保持一致。 -->
+ <section id="days">
+  <h2 class="sec">📅 每日行程</h2>
+
+  <div class="card day">
+   <div class="day-head">
+    <div class="day-num"><span class="d">12.17</span><span class="w">周四</span></div>
+    <div style="flex:1">
+     <div class="day-title">CZ389 落地 · 提车 · 入住柏典</div>
+     <div class="day-route">关西机场 → 大阪市区 · 自驾约 50 分钟</div>
+    </div>
+    <span class="day-toggle" aria-hidden="true">▾</span>
+   </div>
+
+   <div class="daymap">
+    <div class="daymap-bar">
+     <button class="dm-toggle" type="button"
+      data-src="https://maps.google.com/maps?saddr=Kansai%20International%20Airport&daddr=Osaka%20Station&output=embed">🗺️ 展开今日路线地图</button>
+     <span class="dm-note">机场 → 大阪站 · 阪神高速约 50 分钟</span>
+     <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=Kansai%20International%20Airport&destination=Osaka%20Station&travelmode=driving" target="_blank" rel="noopener">Google 导航 ↗</a>
+    </div>
+    <div class="dm-frame"></div>
+   </div>
+
+   <div class="day-body">
+    <div class="tl">
+     <span class="t">09:40</span>
+     <div class="tx">
+      <b>广州白云 CAN 起飞</b> <span class="tag star">✈️ 起飞</span>
+      <small>CZ 389，T2 出发；国际航班建议 07:30 前到机场，托运 + 出境 + 安检留足 2 小时</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🛫 飞行约 3 小时 30 分</span></div>
+    <div class="tl">
+     <span class="t">14:10</span>
+     <div class="tx">
+      <b>抵达 关西机场 KIX</b> <span class="tag star">✈️ 入境</span>
+      <small>落地 T1，入境审查 + 取行李通常 40–60 分钟；日本时间比北京时间快 1 小时，手机关掉自动时区再对表</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 入境取行李 约 40–60 分钟</span></div>
+    <div class="tl">
+     <span class="t">15:20</span>
+     <div class="tx">
+      Bekobe 车行 提车 <span class="tag star">🚗 提车</span>
+      <small>在到达层联系车行，通常有免费接驳车到营业所；柜台出示香港驾照 + IDP + 护照，再核对车况照片、ETC 卡、雪胎（12 月跑京都山区建议确认）、还车油量规则</small><button class="info-btn" type="button" data-target="info-bekobe" aria-expanded="false" aria-label="Bekobe 车行简介">ⓘ</button><div class="info-panel" id="info-bekobe" hidden><p>关西机场周边的地方性租车行，主做机场接送与自驾租车，中文客服不一定有，建议提前把预约号、提车门店地址存在手机里。提车时务必拍全车外观视频，避免还车争议。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 50 分钟（关西机场 → 大阪市区，约 50 公里）</span></div>
+    <div class="tl">
+     <span class="t">16:30</span>
+     <div class="tx">
+      自驾 关西机场 → 大阪市区 <span class="tag star">🚗 进市区</span>
+      <small>走阪神高速湾岸线或关空自动车道，约 50 分钟到市中心；17:00 前后进大阪会碰晚高峰，导航选「避开收费」不一定更快，按实时路况走</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">17:40</span>
+     <div class="tx">
+      入住 大阪 柏典
+      <small>先让酒店确认自营车位（市中心一晚常 2000–3000 日元，<b>建议提前预留</b>）；满位时停附近的 24 小时封顶场，走 5 分钟。停好车今晚就不开了。停车场清单见 <a class="pin" href="#parking">停车安排</a></small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 10 分钟</span></div>
+    <div class="tl">
+     <span class="t">19:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%20%E6%A2%85%E7%94%B0%20%E4%B8%80%E5%B8%A6" target="_blank" rel="noopener">梅田 晚饭</a> <span class="tag star">🍴 晚饭</span>
+      <small>第一天不开车，就近吃；梅田地下街和大丸楼上选择最多，吃完饭便利店补给水和早餐</small>
+     </div>
+    </div>
+    <div class="tl hotel">
+     <span class="t">🏨</span>
+     <div class="tx"><b>夜 1–2 · 大阪 柏典</b><span class="sub">12/17 入住、12/19 退房，头两晚连住（这次共住 4 晚）· 同一间房不用挪，大件行李可寄存到回程</span></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="card day">
+   <div class="day-head">
+    <div class="day-num"><span class="d">12.18</span><span class="w">周五</span></div>
+    <div style="flex:1">
+     <div class="day-title">环球影城 USJ · 一整天 · 晚上桃太郎 + 道顿堀</div>
+     <div class="day-route">自驾约 40 分钟（去程）+ 电车回程 · 柏典 ⇄ 环球影城 ⇄ 难波</div>
+    </div>
+    <span class="day-toggle" aria-hidden="true">▾</span>
+   </div>
+
+   <div class="daymap">
+    <div class="daymap-bar">
+     <button class="dm-toggle" type="button"
+      data-src="https://maps.google.com/maps?saddr=Hotel%20The%20Mitsui&daddr=Universal%20Studios%20Japan&output=embed">🗺️ 展开今日路线地图</button>
+     <span class="dm-note">柏典 → 环球影城 · 自驾约 40 分钟（走阪神高速湾岸线）</span>
+     <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=Hotel%20The%20Mitsui&destination=Universal%20Studios%20Japan&travelmode=driving" target="_blank" rel="noopener">Google 导航 ↗</a>
+    </div>
+    <div class="dm-frame"></div>
+   </div>
+
+   <div class="day-body">
+    <div class="tl">
+     <span class="t">07:10</span>
+     <div class="tx">
+      酒店早餐 · 出发去影城 <span class="tag star">🚗 出发</span>
+      <small>影城 8:30 开门（日子好会提前到 8:00，前一天看官网日历确认），想抢第一波进超级任天堂世界就得这时候出门；早饭在酒店快速解决，路上别买咖啡排队</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 40 分钟（走阪神高速湾岸线，约 15 公里）</span></div>
+    <div class="tl">
+     <span class="t">08:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Japan%20%E3%83%91%E3%83%BC%E3%82%AF%E3%82%A4%E3%83%B3%E3%82%B0" target="_blank" rel="noopener">影城 官方停车场</a> 停车 · 安检 <span class="tag star">🅿️ 停车</span>
+      <small>停车场就在园区旁，一日 <b>3,000 日元起</b>（普通车），进闸取券、出闸在精算机付费；停好步行到入口 5–8 分钟。8 点前到能排进安检前列，安检 8:00 开始</small><button class="info-btn" type="button" data-target="info-usjpark" aria-expanded="false" aria-label="影城停车简介">ⓘ</button><div class="info-panel" id="info-usjpark" hidden><p>Universal Studios Japan 的官方立体停车场就在园区东南侧，普通车一日 3,000 日元起，大型车另计；旺季与周末会加价并可能提前满位。出场前在馆内精算机付费，再走 ETC 以外的普通出口。停车场到园区正门步行约 5–8 分钟，中途是 CityWalk 商业街，餐饮和便利店都在这一段。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">08:15</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=Universal%20Studios%20Japan" target="_blank" rel="noopener">环球影城 USJ</a> 入园 <span class="tag star">🎡 一整天</span>
+      <small>门票必须<b>提前在网上买指定日期的电子票</b>，现场售票窗口经常不开；进门先用官方 App 绑定门票，<b>一进门就抽「超级任天堂世界」的整理券</b>（Area Timed Entry Ticket），抽不到就进不去那个区</small><button class="info-btn" type="button" data-target="info-usj" aria-expanded="false" aria-label="环球影城简介">ⓘ</button><div class="info-panel" id="info-usj" hidden><p>2001 年 3 月开业，是环球影城在亚洲的第一座乐园，分 10 个区域：超级任天堂世界、哈利波特的魔法世界、小黄人乐园、侏罗纪公园、好莱坞、纽约、旧金山、水世界、环球奇境、小镇亲善村。2021 年开放的超级任天堂世界以「马力欧赛车：库巴的挑战书」和「耀西冒险」为核心，采用腕带「Power-Up Band」互动；2024 年「大金刚国度」开放后该区进一步扩建。超级任天堂世界与哈利波特区的「哈利波特禁忌之旅」在人多时需要整理券或快速通行券。门票为指定日期制，官方渠道为官网与官方 App， Lawson 也可购。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">08:30</span>
+     <div class="tx">
+      超级任天堂世界 <span class="tag star">⭐ 第一优先</span>
+      <small>开门就直奔这里，先玩「马力欧赛车」，再排「耀西冒险」；腕带（Power-Up Band，约 4,200 日元）能敲砖块、集金币，小孩和收集控都值。这一区中午后基本要靠整理券或快速券才进得去</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">11:00</span>
+     <div class="tx">
+      哈利波特的魔法世界 <span class="tag star">⭐ 必玩</span>
+      <small>「哈利波特禁忌之旅」是全程最好玩的一个（3D 飞行，容易晕的提前吃药）；「鹰马飞行」是小型过山车。黄油啤酒在活米村，热的更好喝；这一区下午人最多，上午来省一半排队</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">12:30</span>
+     <div class="tx">
+      园内午饭 <span class="tag star">🍴 午饭</span>
+      <small>三根扫帚（哈利波特区，英国风味）、奇诺比奥咖啡厅（任天堂区，造型餐但排队最久）、影城大道的小黄人汉堡都行；<b>要么 11:30 前吃、要么 14:00 后吃</b>，12:30 是全场排队高峰</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">14:00</span>
+     <div class="tx">
+      小黄人乐园 · 侏罗纪公园 · 水世界 <span class="tag star">🎢 下午场</span>
+      <small>「小黄人调皮闹剧乘车游」是室内 4D，「飞天翼龙」是全场最刺激的悬挂式过山车（敢玩就别错过，单人通道能省一半时间）；水世界的特技秀每天 3–4 场，<b>提前 20 分钟进场占中间偏上的座位</b>，前 5 排会湿身</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">16:30</span>
+     <div class="tx">
+      看巡游 · 买手办 <span class="tag">🎠 缓一缓</span>
+      <small>12 月天黑早，16:30 后园灯全亮，圣诞档的巡游和装饰都在这时候最好看；纪念品最后买，出口的影城商店比园区内的小店齐</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 35 分钟 回柏典放车（或电车 25 分钟直达难波）</span></div>
+    <div class="tl">
+     <span class="t">17:40</span>
+     <div class="tx">
+      回酒店放车 · 换鞋 <span class="tag">🛋 缓冲</span>
+      <small>玩一天腿最酸，但今晚桃太郎 20:00 关门，<b>只留 20 分钟</b>：放车、换双鞋、出门，别躺下——一躺就起不来了。车放回酒店后今天不再开，晚上全程打车或地铁，喝酒也不怕</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾 12 分钟 或 🚇 地铁 10 分钟（柏典 → 北堀江，约 3 公里）</span></div>
+    <div class="tl">
+     <span class="t">18:10</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%A4%AA%E9%83%8E%E3%82%B8%E3%83%BC%E3%83%B3%E3%82%BA%20%E5%A4%A7%E9%98%AA%E5%BA%97%20%E5%8C%97%E5%A0%80%E6%B1%9F" target="_blank" rel="noopener">桃太郎 JEANS 大阪店</a> 买牛仔裤 <span class="tag star">👖 目标</span>
+      <small>大阪市西区北堀江 1-12-10，11:00–20:00、年末年始休。<b>17:40 到酒店别躺，放个包、换双鞋就走</b>——从柏典打车 12 分钟（约 1,300 日元）或地铁到「四ツ橋」站走 5 分钟。<b>18:10 到店，留 1 小时 40 分钟</b>：试两条 + 改裤长等 20–30 分钟，19:30 前能拎着裤子出来，改完直接穿走</small><button class="info-btn" type="button" data-target="info-momotaro" aria-expanded="false" aria-label="桃太郎牛仔裤简介">ⓘ</button><div class="info-panel" id="info-momotaro" hidden><p>桃太郎 JEANS 由冈山仓敷児島的 JAPAN BLUE 经营，児島是日本国产牛仔裤的发源地。品牌以「特濃蓝」闻名——用绳染（ロープ染色）反复浸染，颜色极深、落色慢，穿久了才出味。主线分 铜丹（#100 STRAIGHT、#200 TAPERED 等）、出陣（带白色布边 selvedge）、VINTAGE 三个系列，主力克重 14.7oz。大阪店在被称为「Orange Street」的北堀江一带，周边还有不少选货店和咖啡馆。买之前先量好腰围和裤长，日本尺码偏小、且裤长出厂统一 34 英寸，必须现场改。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 20 分钟 到难波（或打车 10 分钟）</span></div>
+    <div class="tl">
+     <span class="t">19:50</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E9%81%93%E9%A1%BF%E5%A0%80" target="_blank" rel="noopener">道顿堀 · 法善寺横丁</a> 晚饭 <span class="tag star">🍶 晚饭</span>
+      <small>从北堀江走回难波正好穿过道顿堀：格力高跑跑人、蟹道乐大螃蟹招牌这时候全亮着，逛一圈再拐进法善寺横丁吃——石板小巷、灯笼、十几家只有吧台的小店，比主街安静得多。<b>串炸、关东煮、亲子丼这类小店的翻台快，20:00 到不算晚</b>；想吃正经餐厅就提前用 Google 地图看营业到几点（多数 22:00 最后点单）</small><button class="info-btn" type="button" data-target="info-dotonbori" aria-expanded="false" aria-label="道顿堀简介">ⓘ</button><div class="info-panel" id="info-dotonbori" hidden><p>沿道顿堀川两岸展开的商业街区，1615 年由安井道顿开凿运河而成。江户时代起就是大阪的剧场与饮食中心，现在以霓虹招牌和章鱼烧、串炸闻名。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">21:30</span>
+     <div class="tx">
+      步行回酒店 <span class="tag">🌙 收尾</span>
+      <small>从难波走回柏典约 15 分钟，或者打车 3 公里约 1,500 日元；今天喝了酒就别动车</small>
+     </div>
+    </div>
+    <div class="tl hotel">
+     <span class="t">🏨</span>
+     <div class="tx"><b>夜 2 · 大阪 柏典</b><span class="sub">12/18 连住第二晚（同一间房）· 车停回酒店，明天上午退房去京都</span></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="card day">
+   <div class="day-head">
+    <div class="day-num"><span class="d">12.19</span><span class="w">周六</span></div>
+    <div style="flex:1">
+     <div class="day-title">大阪 → 吉卜力公园 · 晚上到京都入住俵屋</div>
+     <div class="day-route">自驾约 3 小时 20 分（含休息）· 大阪 → 爱知长久手 → 京都 · 全天 260 公里</div>
+    </div>
+    <span class="day-toggle" aria-hidden="true">▾</span>
+   </div>
+
+   <div class="daymap">
+    <div class="daymap-bar">
+     <button class="dm-toggle" type="button"
+      data-src="https://maps.google.com/maps?saddr=Hotel%20The%20Mitsui&daddr=Tawaraya%20Ryokan&waypoints=%E9%A4%8A%E8%80%81SA%7CGhibli%20Park%7C%E8%8D%89%E6%B4%A5PA&output=embed">🗺️ 展开今日路线地图</button>
+     <span class="dm-note">大阪 → 養老 SA（休息）→ 吉卜力公园 → 草津 PA（休息）→ 京都</span>
+     <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=Hotel%20The%20Mitsui&destination=Tawaraya%20Ryokan&travelmode=driving&waypoints=Ghibli%20Park" target="_blank" rel="noopener">Google 导航 ↗</a>
+    </div>
+    <div class="dm-frame"></div>
+   </div>
+
+   <div class="day-body">
+    <div class="day-note"><span class="t">⏱ 这天的时间账（先说结论）</span>
+     大仓库票面 <b>10:00–11:00</b>，<b>11:00 不进闸就作废</b>。大阪柏典（中央区马场町）到爱知长久手 <b>175 公里、约 2 小时 10 分</b>，周六早上东名/名神车流大，再算上停车场满位、走去北口，<b>7:50 前必须上高速</b>——所以今天 6:45 起床、7:20 在房间吃早饭，早饭别拖成自助慢慢挑，吃完直接装车。</div>
+    <div class="tl">
+     <span class="t">06:45</span>
+     <div class="tx">
+      起床 · 洗漱 <span class="tag star">⏰ 早起</span>
+      <small>不用抢 6 点的头班，但也不能按平时 8 点起。前一天晚上把要带的包收好、车钥匙和驾照放一起，早上少折腾 15 分钟</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">07:20</span>
+     <div class="tx">
+      酒店早餐（房内或楼下快吃） <span class="tag star">🍳 早饭</span>
+      <small>柏典的自助早餐 7:00 开，<b>吃 30–35 分钟就够</b>，别边吃边刷手机；咖啡要喝就打包带走。冬天早上冷，外套直接穿上车，别等出门再翻箱</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">07:50</span>
+     <div class="tx">
+      退房 · 行李装车 · 出发 <span class="tag star">🧳 出发</span>
+      <small>行李全部带下车装后备箱（12/22 才回柏典，别寄存了）；<b>导航直接设「吉卜力公园」或「モリコロパーク北1駐車場」</b>，别设「爱·地球博纪念公园」这种大范围地名。出门上阪神高速 → 名神，一路往东</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 1 小时（大阪 → 養老 SA，约 100 公里）</span></div>
+    <div class="tl">
+     <span class="t">08:50</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E9%A4%8A%E8%80%81%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%A8%E3%83%AA%E3%82%A2" target="_blank" rel="noopener">養老 SA</a>（名神·下り／往名古屋方向）· 第一次休息 <span class="tag star">☕ 休息 15 分</span>
+      <small>岐阜县养老町，从大阪出来正好 1 小时，是进爱知前最顺的一个大站：<b>餐厅 7:00–22:00、卖店与纪念品区 24 小时</b>，厕所、便利店、ATM 都有，小车位 168 个。<b>只停 15 分钟</b>：上厕所 + 买瓶水 + 换人开，别坐下吃早饭——真正要吃饭的地方在后面</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 1 小时 10 分（養老 SA → 长久手，约 75 公里）</span></div>
+    <div class="tl">
+     <span class="t">10:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%96%E3%83%AA%E3%83%91%E3%83%BC%E3%82%AF" target="_blank" rel="noopener">吉卜力公园</a> 停车 · 走去北口 <span class="tag star">🅿️ 停车</span>
+      <small>走名神 → 新名神 → 东名，<b>长久手 IC</b> 下来 5 分钟；周六北1 场 9:30 就可能满，<b>看沿路电光板指示，满了直接进「北2」或「东」停车场</b>（东场周六才开、只有北1 的十分之一人，走到北口 600 米）。<b>停车费周六按拥挤期 1,000 日元</b>（平日 500），出场前先在园内精算机付掉。从停车场走到北口检票 10–15 分钟，<b>10:15 到闸口最稳</b></small><button class="info-btn" type="button" data-target="info-ghibli" aria-expanded="false" aria-label="吉卜力公园简介">ⓘ</button><div class="info-panel" id="info-ghibli" hidden><p>2022 年 11 月开园，建在 2005 年爱知世博会旧址「爱·地球博纪念公园」里，由宫崎骏亲自参与监修。分五个区域：「吉卜力的大仓库」（室内展厅，入馆时间指定）、「青春之丘」（《侧耳倾听》的地球屋）、「どんどこ森」（《龙猫》的五月与梅之家）、「幽灵公主之里」、「魔女之谷」（《哈尔的移动城堡》《魔女宅急便》）。2024 年「魔女之谷」开放后五个区域齐备。全预约制、每日限流约 5,000 人，园内不卖票。<b>票分两档：</b>「大さんぽ券スタンダード」含五区入场与大仓库，但地球屋、五月与梅之家、哈尔城堡、欧其诺宅邸的<b>室内</b>进不去；「プレミアム」才含这几处室内。两档都能进所有餐厅和商店。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">10:20</span>
+     <div class="tx">
+      吉卜力的大仓库 入场 <span class="tag star">⏰ 10:00–11:00 入场</span>
+      <small><b>票面时段 10:00–11:00，最晚 11:00 必须进闸，过点作废</b>；门票是电子票，<b>出发前截图存相册</b>（园区信号不稳），入场会随机核对买票人护照，同行者须同时进。大仓库里先看「中央大楼梯」和「子どもの街」，再上二楼的常设展；室内约 1.5–2 小时，逛完出来正好接午饭</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 出大仓库，往青春之丘方向走</span></div>
+    <div class="tl">
+     <span class="t">12:10</span>
+     <div class="tx">
+      园内午饭 <span class="tag star">🍴 午饭</span>
+      <small>大仓库里的「大陆横断飞行咖啡厅」、魔女之谷的餐厅都能吃；12:10 出来吃正好卡在 12 点那波之前，排队 15 分钟左右。<b>标准券照样能进所有餐厅、商店</b>，受限的只是几栋建筑的室内。注意：<b>园区内没有可以吃自带食物的地方</b>，要吃自己带的就得走回公园的广场</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">13:20</span>
+     <div class="tx">
+      青春之丘 · 幽灵公主之里 <span class="tag star">🌳 户外区</span>
+      <small>标准券的<b>主要看点在这两个区</b>：青春之丘的地球屋、幽灵公主之里的塔塔拉场，都是<b>建筑外观 + 周边环境</b>，可以绕着走、拍个够，只是进不了屋内的房间和细节陈设。<b>顺序建议：大仓库 → 青春之丘（200 米）→ 幽灵公主之里（600 米）→ 魔女之谷（400 米），最后去 どんどこ森</b>，因为どんどこ森离得最远（850 米、要上山），16:00 后那一片人最多、坡道也冷</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 6 分钟（往山谷方向 400 米）</span></div>
+    <div class="tl">
+     <span class="t">14:30</span>
+     <div class="tx">
+      魔女之谷 <span class="tag star">🏰 压轴</span>
+      <small>2024 年新开的区，也是最大的一个：<b>哈尔的移动城堡、欧其诺宅邸、魔女宅急便的面包店「グーチョキパン屋」</b>外观都能看、能拍，整片山谷的欧风街景本身就值一趟。进城堡内部和宅邸要「プレミアム」，标准券在门口看看外观就行，不用纠结</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">15:25</span>
+     <div class="tx">
+      どんどこ森 · 龙猫的家 <span class="tag star">🌳 收尾</span>
+      <small>从魔女之谷往西走 850 米、要上坡，<b>这是全场最远的一段</b>，所以放到最后。五月与梅之家只能看外观，山顶的「どんどこ堂」要爬一段木栈道，体力够就上去看一眼；<b>16:30 这个区停止入场</b>，别拖</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">15:45</span>
+     <div class="tx">
+      园区商店 · 买周边 <span class="tag star">🛍 伴手礼</span>
+      <small>「冒险飞行团」和魔女之谷的店最大，龙猫、无脸男、魔女宅急便的限定品都在这；<b>标准券买周边没限制</b>，室内进不去的遗憾可以在这里补一点。16:00 前出园</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">16:00</span>
+     <div class="tx">
+      出园 · 往京都 <span class="tag star">🚗 移动</span>
+      <small>园内整整 5 个半小时，标准券的路线走得完还很松——省下了几个室内展馆的时间，反而可以慢慢拍。出园前在停车场旁便利店买水买咖啡；<b>停车费先在园内精算机付掉</b>，16:00 是出场高峰，出口会排队 10–15 分钟，<b>16:20 能上高速就算顺利</b></small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 1 小时 15 分（长久手 → 草津 PA，约 105 公里）</span></div>
+    <div class="tl">
+     <span class="t">17:35</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E6%B4%A5PA" target="_blank" rel="noopener">草津 PA</a>（名神·上り／往京都方向）· 第二次休息 <span class="tag star">☕ 休息 10 分</span>
+      <small>进京都前最后一个大站，滋贺草津。<b>只上厕所、不吃饭</b>——18:40 到俵屋还有怀石，吃了就浪费；冬天这一段山区路面可能结冰，休息完换人开、把速度降下来</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 35 分钟（草津 PA → 京都麸屋町，约 30 公里）</span></div>
+    <div class="tl">
+     <span class="t">18:15</span>
+     <div class="tx">
+      停车 麸屋町通周边 <span class="tag star">🅿️ 停车</span>
+      <small>走新名神 → 名神，从京都东或京都南出口进城。车停 <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%BA%E9%BA%B8%E5%B1%8B%E7%94%BA%E9%80%9A" target="_blank" rel="noopener">麸屋町通周边的 24 小时封顶场</a>（一晚约 1500–2500 日元），导航设停车场地址、别设「麸屋町通」；接下来三天不动车</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">18:40</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E4%BF%B5%E5%B1%8B%E6%97%85%E9%A6%86" target="_blank" rel="noopener">俵屋旅馆</a> 入住 <span class="tag star">🏯 入住</span>
+      <small>京都御三家之首，1704 年前后创业，至今仍由第十一代经营；房间是数奇屋造。旅馆在麸屋町通的窄巷里，车进不去，行李让旅馆到巷口来接；<b>务必提前跟俵屋说今晚 18:40 后到、晚餐排到 19:15</b>，这个点比常规入住晚了不少，不说会被当成 no-show</small><button class="info-btn" type="button" data-target="info-tawaraya" aria-expanded="false" aria-label="俵屋旅馆简介">ⓘ</button><div class="info-panel" id="info-tawaraya" hidden><p>创业于江户宝永年间（1704–1711），最初是织物批发商兼营旅宿，后专营旅馆，是京都「御三家」之首。木造两层数奇屋造，客房不到 20 间，料理与待客以极简见长。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">19:15</span>
+     <div class="tx">
+      旅馆内用晚餐 <span class="tag star">🍶 怀石</span>
+      <small>赶了一天路，进门先泡个澡再吃。怀石按季节走，12 月会有蟹、鸭、根菜和热清酒；19:15 开席不算晚，吃完正好早睡，明早 07:30 就要起来走东山</small>
+     </div>
+    </div>
+    <div class="tl hotel">
+     <span class="t">🏨</span>
+     <div class="tx"><b>夜 3–4 · 京都 俵屋旅馆</b><span class="sub">12/19–12/21 两晚 · 麸屋町通 · 含早晚两餐；车停附近停车场不动</span></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="card day">
+   <div class="day-head">
+    <div class="day-num"><span class="d">12.20</span><span class="w">周日</span></div>
+    <div style="flex:1">
+     <div class="day-title">东山一线：清水寺 · 二年坂 · 八坂神社 · 鸠居堂 · 建仁寺</div>
+     <div class="day-route">打车 + 步行 · 东山 → 寺町 → 祇园 · 车留在停车场</div>
+    </div>
+    <span class="day-toggle" aria-hidden="true">▾</span>
+   </div>
+
+   <div class="daymap">
+    <div class="daymap-bar">
+     <button class="dm-toggle" type="button"
+      data-src="https://maps.google.com/maps?saddr=Kiyomizu-dera&daddr=Gion%20Shirakawa&waypoints=%E6%9D%BE%E6%A0%84%E5%A0%82%20%E7%94%A3%E5%AF%A7%E5%9D%82%E5%BA%97%7CYasaka%20Shrine%7C%E9%B3%A9%E5%B1%85%E5%A0%82%20%E6%9C%AC%E5%BA%97%7CKenninji&output=embed">🗺️ 展开今日路线地图</button>
+     <span class="dm-note">清水寺 → 松荣堂产宁坂 → 八坂神社 → 鸠居堂 → 建仁寺 · 步行约 4 公里（东山不开车）</span>
+     <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=Kiyomizu-dera&destination=Gion%20Shirakawa&travelmode=walking&waypoints=%E6%9D%BE%E6%A0%84%E5%A0%82%20%E7%94%A3%E5%AF%A7%E5%9D%82%E5%BA%97%7CYasaka%20Shrine%7C%E9%B3%A9%E5%B1%85%E5%A0%82%20%E6%9C%AC%E5%BA%97%7CKenninji" target="_blank" rel="noopener">步行导航 ↗</a>
+     <a class="dm-go" href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%9D%82%E8%A6%B3%E5%85%89%E9%A7%90%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener">🅿️ 清水坂停车场 ↗</a>
+    </div>
+    <div class="dm-frame"></div>
+   </div>
+
+   <div class="day-body">
+    <div class="tl">
+     <span class="t">07:30</span>
+     <div class="tx">
+      旅馆早餐
+      <small>俵屋的早饭一般 7:30–8:30 之间送进房，汤豆腐、烤鱼、白饭配渍物；吃完再出门，不用赶</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚕 打车约 12 分钟（俵屋 → 清水寺，约 1,200 日元）</span></div>
+    <div class="tl">
+     <span class="t">09:10</span>
+     <div class="tx">
+      旅馆门口打车去清水寺 <span class="tag">🚕 打车</span>
+      <small>让旅馆前台叫车，别自己走到大路拦；<b>别开车</b>——清水寺境内没有停车场，最近的是市营清水坂観光駐車場（1,600 日元/日、59 位），周日 10 点后基本满，而且下车还要爬 8 分钟坡。打车直接停在茶碗坂/松原通的上山口，走 5 分钟就到仁王门</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">09:30</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B0%B4%E5%AF%BA" target="_blank" rel="noopener">清水寺</a> <span class="tag star">⭐ 必逛</span>
+      <small>12 月下旬红叶基本收尾，但清水舞台和音羽瀑布不看季节；9:30 前人已经少很多，从仁王门进去一路下坡走</small><button class="info-btn" type="button" data-target="info-kiyomizu" aria-expanded="false" aria-label="清水寺简介">ⓘ</button><div class="info-panel" id="info-kiyomizu" hidden><p>始建于 778 年，京都最古老的寺院之一，1994 年列入世界文化遗产。本堂前的「清水舞台」由 139 根巨大立柱撑起、不用一根钉子，悬于锦云溪之上。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 15 分钟</span></div>
+    <div class="tl">
+     <span class="t">11:30</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E6%A0%84%E5%A0%82%20%E7%94%A3%E5%AF%A7%E5%9D%82%E5%BA%97" target="_blank" rel="noopener">松荣堂 产宁坂店</a> 买线香 <span class="tag star">🕯 目标</span>
+      <small>三年坂上的「青龙苑」里，从清水寺下来正好路过、不用折返。10:00–18:00、全年无休；<b>「ときの香」系列只有这家店有</b>，京野菜香袋也是本店限定。先让店员点一小段试闻——甜香（白檀系）和苦香（沉香系）差别很大，别按包装买。带护照，同店满 5,000 日元可免税。约 20 分钟</small><button class="info-btn" type="button" data-target="info-shoyeido" aria-expanded="false" aria-label="松荣堂简介">ⓘ</button><div class="info-panel" id="info-shoyeido" hidden><p>创业于 1705 年前后，京都三百年的香老铺，从丹波篠山的「笹屋」起家，一直只做薫香。产宁坂店 2000 年开在清水寺旁的「青龙苑」内，町家风店面，独家卖「ときの香」系列和京野菜造型的匂い袋（1,925 日元）。京都本店在乌丸通二条，9:00–18:00、品种最全，隔壁「薫習館」可免费闻香（10:00–17:00，不定休）。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 1 分钟（同一段坡道）</span></div>
+    <div class="tl">
+     <span class="t">12:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E4%BA%8C%E5%B9%B4%E5%9D%82%E3%83%BB%E4%B8%89%E5%B9%B4%E5%9D%82" target="_blank" rel="noopener">二年坂・三年坂</a>
+      <small>从清水寺下来的石板坡道，两边是町家改的杂货店和小吃；周末人多，走路注意脚下，穿运动鞋比木屐稳</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 10 分钟</span></div>
+    <div class="tl">
+     <span class="t">12:30</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE" target="_blank" rel="noopener">八坂神社</a>
+      <small>祇园的中心，本殿是日本少见的「祇园造」；12 月人不多，从西楼门出去就是四条通，往西走去寺町买线香</small><button class="info-btn" type="button" data-target="info-yasaka" aria-expanded="false" aria-label="八坂神社简介">ⓘ</button><div class="info-panel" id="info-yasaka" hidden><p>京都祇园的镇守社，祭祀素戔呜尊，祇园祭即由此发端。本殿采用独特的「祇园造」——正殿与拜殿同一屋顶覆盖，是日本建筑史上少见的形制。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 10 分钟（四条通往西，到寺町通右转）</span></div>
+    <div class="tl">
+     <span class="t">13:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E9%B3%A9%E5%B1%85%E5%A0%82%20%E6%9C%AC%E5%BA%97%20%E4%BA%AC%E9%83%BD" target="_blank" rel="noopener">鸠居堂 本店</a> 买炼香 · 和纸 <span class="tag star">🕯 目标</span>
+      <small>寺町通、本能寺正对面，1663 年创业的老铺。10:00–18:00、只休 1/1–1/4（12/31 到 17:00）；<b>炼香「黑方」「梅花」和书画用墨是招牌</b>，和纸信笺、金封也在这买。店内可试闻，约留 30 分钟；出门往北 2 分钟就是锦市场，正好吃午饭</small><button class="info-btn" type="button" data-target="info-kyukyodo" aria-expanded="false" aria-label="鸠居堂简介">ⓘ</button><div class="info-panel" id="info-kyukyodo" hidden><p>1663 年（宽文三年）创业于京都寺町，最初是药种商，后转营香与文房用品，江户时代起就是宫廷与寺社的供货商。招牌是调和香「黑方」「梅花」——按平安时代宫廷配方调制的炼香，以及书画用墨、和纸、信封。东京银座另有一家本店。京都本店只休 1/1–1/4，12/31 提前到 17:00 关门。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">13:40</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E9%8C%A6%E5%B8%82%E5%A0%B4" target="_blank" rel="noopener">锦市场 · 寺町一带</a> 午饭 <span class="tag star">🍴 午饭</span>
+      <small>从鸠居堂往北走 2 分钟就是锦市场北端；周日人多，挑市场边上的小料理店坐下吃，比站着吃舒服。吃完走回祇园方向约 15 分钟</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 15 分钟（回祇园方向）</span></div>
+    <div class="tl">
+     <span class="t">14:40</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%BB%BA%E4%BB%81%E5%AF%BA" target="_blank" rel="noopener">建仁寺</a> <span class="tag star">🎫 需购票</span>
+      <small>京都最古老的禅寺，风神雷神图屏风（国宝）和双龙图的法堂天井画是重点；室内可脱鞋坐一会儿，冬天正合适</small><button class="info-btn" type="button" data-target="info-kenninji" aria-expanded="false" aria-label="建仁寺简介">ⓘ</button><div class="info-panel" id="info-kenninji" hidden><p>1202 年由荣西禅师开山，是日本最早的禅宗寺院。方丈室的「风神雷神图屏风」为俵屋宗达所作（原件藏京都国立博物馆，寺内为高精度复制），法堂天井的「双龙图」为 2002 年小泉淳作所绘。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 8 分钟</span></div>
+    <div class="tl">
+     <span class="t">16:30</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E7%A5%87%E5%9B%AD%E7%99%BD%E5%B7%9D" target="_blank" rel="noopener">祇园白川</a> <span class="tag star">📷 拍照</span>
+      <small>花见小路旁沿白川的一条小径，柳树、石板、木格窗，是天黑前后最好看的一段；不追艺伎、不闯私道，安静走一遍就够</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚕 打车约 8 分钟（白川 → 麸屋町，约 900 日元）</span></div>
+    <div class="tl">
+     <span class="t">17:40</span>
+     <div class="tx">
+      打车回俵屋 · 泡澡歇脚 <span class="tag">🛋 缓冲</span>
+      <small>白川一带傍晚人多、石板路滑，走回麸屋町要 20 分钟，打车更快；<b>车整天没动过，停在麸屋町通旁的封顶场</b>，今晚也不用取</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">18:30</span>
+     <div class="tx">
+      旅馆内用晚餐
+      <small>第二晚的怀石会换菜单，通常比第一晚更清淡收尾；吃完可以问旅馆要一张附近散步的地图</small>
+     </div>
+    </div>
+    <div class="tl hotel">
+     <span class="t">🏨</span>
+     <div class="tx"><b>夜 4 · 京都 俵屋旅馆</b><span class="sub">12/20 第二晚 · 明天上午换到南禅寺的菊水</span></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="card day">
+   <div class="day-head">
+    <div class="day-num"><span class="d">12.21</span><span class="w">周一</span></div>
+    <div style="flex:1">
+     <div class="day-title">换旅馆：南禅寺 · 哲学之道 · 银阁寺</div>
+     <div class="day-route">自驾 15 分钟换馆 + 步行约 7 公里 · 京都东北部</div>
+    </div>
+    <span class="day-toggle" aria-hidden="true">▾</span>
+   </div>
+
+   <div class="daymap">
+    <div class="daymap-bar">
+     <button class="dm-toggle" type="button"
+      data-src="https://maps.google.com/maps?saddr=Tawaraya%20Ryokan&daddr=Eikando&waypoints=Nanzenji%20Temple%7CPhilosophers%20Path%7CGinkakuji&output=embed">🗺️ 展开今日路线地图</button>
+     <span class="dm-note">俵屋 → 南禅寺 → 银阁寺 · 步行约 4 公里，银阁寺有停车场</span>
+     <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=Tawaraya%20Ryokan&destination=Eikando&travelmode=driving&waypoints=Nanzenji%20Temple%7CPhilosophers%20Path%7CGinkakuji" target="_blank" rel="noopener">Google 导航 ↗</a>
+    </div>
+    <div class="dm-frame"></div>
+   </div>
+
+   <div class="day-body">
+    <div class="tl">
+     <span class="t">08:00</span>
+     <div class="tx">
+      旅馆早餐 <span class="tag">🍳 早饭</span>
+      <small>俵屋的早饭 7:30–8:30 送进房，今天不用赶——但<b>10:30 前要到南禅寺，所以 9:30 必须退完房</b>。退房时通常会被送到门口道别，留 10 分钟</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">09:30</span>
+     <div class="tx">
+      退房 · 取车 <span class="tag">🧳 退房</span>
+      <small>车停在麸屋町通旁的封顶场，走过去 3 分钟；<b>大件行李让俵屋直接送到菊水</b>（京都市内同一片，旅馆之间常有宅急便合作，前一天跟前台说好），只把随身包带上车</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 15 分钟（麸屋町 → 南禅寺，约 4 公里）</span></div>
+    <div class="tl">
+     <span class="t">10:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%A6%85%E5%AF%BA" target="_blank" rel="noopener">南禅寺</a> 寄存行李 <span class="tag star">🏯 入住</span>
+      <small>先把车停 <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%A6%85%E5%AF%BA%E9%A7%90%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener">南禅寺停车场</a>（1 小时约 600 日元，三门旁），行李放到菊水再进寺；境内免费，三门、方丈、水路阁分开收票</small><button class="info-btn" type="button" data-target="info-nanzenji" aria-expanded="false" aria-label="南禅寺简介">ⓘ</button><div class="info-panel" id="info-nanzenji" hidden><p>1291 年由龟山上皇舍离宫改建，是日本禅宗最高寺院。境内「三门」号称天下龙门，水路阁则是 1890 年建的红砖水道桥，明治洋风与禅寺并置，是京都少见的组合。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 5 分钟</span></div>
+    <div class="tl">
+     <span class="t">11:30</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E8%B7%AF%E9%98%81" target="_blank" rel="noopener">水路阁</a> <span class="tag star">📷 拍照</span>
+      <small>红砖拱桥式的疏水道，1890 年建成，从琵琶湖引水到京都；夏天绿荫、冬天枯枝，人少好拍，桥下可以走进去看拱洞</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 10 分钟</span></div>
+    <div class="tl">
+     <span class="t">12:30</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%93%B2%E5%AD%A6%E4%B9%8B%E9%81%93" target="_blank" rel="noopener">哲学之道</a> <span class="tag star">🚶 散步</span>
+      <small>沿疏水渠的一条 2 公里步道，因西田几多郎常在此散步得名；12 月没有樱花，但枯枝、水声、偶尔的猫，反而是最安静的时候</small><button class="info-btn" type="button" data-target="info-tetsugaku" aria-expanded="false" aria-label="哲学之道简介">ⓘ</button><div class="info-panel" id="info-tetsugaku" hidden><p>连接银阁寺与南禅寺、沿琵琶湖疏水渠的步道，全长约 2 公里。京都大学哲学家西田几多郎每日在此散步思考，因而得名。春季是关西最著名的樱花隧道之一。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 20 分钟</span></div>
+    <div class="tl">
+     <span class="t">14:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E9%93%B6%E9%98%81%E5%AF%BA" target="_blank" rel="noopener">银阁寺</a> <span class="tag star">🎫 需购票</span>
+      <small>足利义政的山庄，观音殿两层、下层是「心空殿」；枯山水的银沙滩和向月台是重点，绕一圈 40 分钟左右。银阁寺前的停车场很小、旺季排队，今天从哲学之道走过来就行，不用挪车</small><button class="info-btn" type="button" data-target="info-ginkakuji" aria-expanded="false" aria-label="银阁寺简介">ⓘ</button><div class="info-panel" id="info-ginkakuji" hidden><p>正式名慈照寺，1482 年足利义政仿金阁寺所建，作为东山殿。观音殿并未贴银箔，「银阁」之名出自江户时代。庭园中的「银沙滩」「向月台」两处砂盛是日本枯山水代表作。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 20 分钟</span></div>
+    <div class="tl">
+     <span class="t">16:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E6%B0%B8%E8%A7%82%E5%A0%82" target="_blank" rel="noopener">永观堂</a> <span class="tag star">🎫 需购票</span>
+      <small>从银阁寺走回来正好路过；12 月红叶基本结束，但境内回廊、多宝塔和放生池本身很好走，人比旺季少太多</small><button class="info-btn" type="button" data-target="info-eikando" aria-expanded="false" aria-label="永观堂简介">ⓘ</button><div class="info-panel" id="info-eikando" hidden><p>正式名禅林寺，853 年由空海弟子真绍创建。阿弥陀堂内的「回首阿弥陀」佛像头向左转，是日本唯一一尊回望姿态的阿弥陀，被视为迎接众生的象征。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">18:00</span>
+     <div class="tx">
+      菊水 入住 + 晚餐
+      <small>南禅寺参道的料理旅馆，房型都带数奇屋风；晚餐按怀石上，吃完可以在馆内泡汤，明天要赶西芳寺的预约时段</small>
+     </div>
+    </div>
+    <div class="tl hotel">
+     <span class="t">🏨</span>
+     <div class="tx"><b>夜 5 · 京都 菊水</b><span class="sub">12/21 一晚 · 南禅寺参道 · 含早晚两餐，晚餐时间入住时确认</span></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="card day">
+   <div class="day-head">
+    <div class="day-num"><span class="d">12.22</span><span class="w">周二</span></div>
+    <div style="flex:1">
+     <div class="day-title">西芳寺（苔寺）→ 回大阪 · 回柏典连住</div>
+     <div class="day-route">自驾约 1 小时 · 京都西郊 → 大阪</div>
+    </div>
+    <span class="day-toggle" aria-hidden="true">▾</span>
+   </div>
+
+   <div class="daymap">
+    <div class="daymap-bar">
+     <button class="dm-toggle" type="button"
+      data-src="https://maps.google.com/maps?saddr=Nanzenji%20Temple&daddr=Hotel%20The%20Mitsui&waypoints=Saihoji%7CArashiyama&output=embed">🗺️ 展开今日路线地图</button>
+     <span class="dm-note">南禅寺 → 西芳寺 → 岚山 → 大阪 · 车程约 1 小时</span>
+     <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=Nanzenji%20Temple&destination=Hotel%20The%20Mitsui&travelmode=driving&waypoints=Saihoji%7CArashiyama" target="_blank" rel="noopener">Google 导航 ↗</a>
+    </div>
+    <div class="dm-frame"></div>
+   </div>
+
+   <div class="day-body">
+    <div class="tl">
+     <span class="t">08:00</span>
+     <div class="tx">
+      菊水早餐 <span class="tag star">🧳 退房</span>
+      <small>料理旅馆早饭一般 7:30–8:30；吃完退房、行李装车直接走。今天要赶西芳寺的预约时段，别拖到 9 点才出门</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 30 分钟（南禅寺 → 西芳寺）</span></div>
+    <div class="tl">
+     <span class="t">09:50</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E8%8A%B3%E5%AF%BA%20%E8%8B%94%E5%AF%BA" target="_blank" rel="noopener">西芳寺 · 苔寺</a> 报到 <span class="tag star">🌿 需预约</span>
+      <small><b>寺内没有停车场</b>，车停 <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E8%8B%94%E5%AF%BA%E9%A7%90%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener">苔寺停车场</a>再走 5 分钟（参道很窄，别开进去）。<b>提前 10 分钟到门口报预约名</b>，迟到可能不让进；进本堂先抄一段延命十句观音经（约 15–20 分钟），再进庭园，全程约 1 小时。120 多种苔藓铺满庭园，本堂内不能拍，庭园可以拍但不能用三脚架</small><button class="info-btn" type="button" data-target="info-saihoji" aria-expanded="false" aria-label="西芳寺简介">ⓘ</button><div class="info-panel" id="info-saihoji" hidden><p>正式名西芳寺，临济宗寺院，1994 年作为「古都京都的文化财」列入世界文化遗产。1339 年梦窗疏石改宗并造园，上段枯山水、下段池泉回游式，是日本庭园史上的分水岭；江户以来苔藓蔓生，故俗称「苔寺」。1977 年起实行事前申込制的少人数参拜，须在本堂抄经后入园，全程约 1 小时。在线申请自参拜日 2 个月前开放、至前一天 23:59 截止，参拜冥加料 4,000 日元起（另收每人 165 日元系统费），取消规定：4 天前免费、3 天前至前日 50%、当日 100%。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 15 分钟（铃虫寺方向）</span></div>
+    <div class="tl">
+     <span class="t">11:20</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E9%88%B4%E8%99%AB%E5%AF%BA%20%E5%8D%8E%E5%9A%B4%E5%AF%BA" target="_blank" rel="noopener">铃虫寺（华严寺）</a> <span class="tag star">🍵 顺路</span>
+      <small>西芳寺步行可达，以「唯一能实现愿望的地藏」和住持说法闻名，参拜含抹茶和点心；说法有固定场次、约 40 分钟，赶时间就在门口看看</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 20 分钟（苔寺 → 岚山，约 8 公里）</span></div>
+    <div class="tl">
+     <span class="t">12:10</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%B2%9A%E5%B1%B1%20%E6%B8%A1%E6%9C%88%E6%A1%A5" target="_blank" rel="noopener">岚山 · 渡月桥</a> 午饭 <span class="tag star">🍴 午饭</span>
+      <small>车停 <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%E9%A7%90%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener">岚山停车场</a>（1 小时 600–1000 日元、有封顶）。桂川边的渡月桥、竹林小径都在一处；午饭在天龙寺一带解决，汤豆腐或鳗鱼饭都合适，12 月游客比红叶季少一半。<b>吃完别拖，14:00 前要进竹林</b>，12 月天黑得早</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">14:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%B5%90%E5%B1%B1%20%E7%AB%B9%E6%9E%97%E5%B0%8F%E5%BE%84" target="_blank" rel="noopener">竹林小径 · 天龙寺</a> <span class="tag star">📷 散步</span>
+      <small>竹林一段 500 米，人多但值得走；天龙寺曹源池庭园也是世界遗产，12 月 16:30 停止入园，时间够就进去看一圈</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 55 分钟（岚山 → 大阪柏典，约 55 公里）</span></div>
+    <div class="tl">
+     <span class="t">15:40</span>
+     <div class="tx">
+      自驾 岚山 → 大阪 柏典 <span class="tag star">🚗 回大阪</span>
+      <small>走名神（京都南 → 吹田）约 55 分钟；<b>15:40 出发、16:40 前能到酒店</b>，正好卡在 17:00 晚高峰前。要是拖到 16:30 才上路，就在京都南 IC 前先排 20 分钟队</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">16:30</span>
+     <div class="tx">
+      入住 大阪 柏典（回程第一晚） <span class="tag star">🏨 入住</span>
+      <small>回到同一家柏典，前两晚寄存的大件行李可以直接让前台送进房；确认 12/22、12/23 这两晚是否同一间房、和头两晚是不是同一房型，今晚不开车</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 10 分钟</span></div>
+    <div class="tl">
+     <span class="t">18:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E7%94%B0" target="_blank" rel="noopener">梅田 晚饭</a> <span class="tag star">🍴 晚饭</span>
+      <small>最后在大阪的一晚，去梅田地下街或大丸楼上吃；顺便把要带回国的伴手礼在百货地下买齐，比机场便宜</small>
+     </div>
+    </div>
+    <div class="tl hotel">
+     <span class="t">🏨</span>
+     <div class="tx"><b>夜 6 · 大阪 柏典</b><span class="sub">12/22 回程第一晚（总第 3 晚）· 车停酒店车库，明天一整天不动，坐地铁在市区逛</span></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="card day">
+   <div class="day-head">
+    <div class="day-num"><span class="d">12.23</span><span class="w">周三</span></div>
+    <div style="flex:1">
+     <div class="day-title">大阪市内 一天 · 今昔馆 · 浪速之汤 · 新世界</div>
+     <div class="day-route">地铁 + 步行 · 车停在柏典不动 · 全天不赶路</div>
+    </div>
+    <span class="day-toggle" aria-hidden="true">▾</span>
+   </div>
+
+   <div class="daymap">
+    <div class="daymap-bar">
+     <button class="dm-toggle" type="button"
+      data-src="https://maps.google.com/maps?saddr=Hotel%20The%20Mitsui&daddr=Osaka%20Museum%20of%20Housing%20and%20Living&waypoints=Shinsekai&output=embed">🗺️ 展开今日路线地图</button>
+     <span class="dm-note">柏典 → 天神桥六丁目（今昔馆）→ 新世界 · 全程地铁，车不动</span>
+     <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=Hotel%20The%20Mitsui&destination=Shinsekai&travelmode=transit&waypoints=Osaka%20Museum%20of%20Housing%20and%20Living" target="_blank" rel="noopener">Google 导航 ↗</a>
+    </div>
+    <div class="dm-frame"></div>
+   </div>
+
+   <div class="day-body">
+    <div class="tl">
+     <span class="t">09:00</span>
+     <div class="tx">
+      酒店早餐 · 睡到自然醒 <span class="tag">☕ 慢启动</span>
+      <small>前两天都在跑，今天不设闹钟；车今天一整天不动，出门坐地铁。想再晚一点也行，今天的安排都挪得动</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚇 地铁约 20 分钟（到「天神橋筋六丁目」）</span></div>
+    <div class="tl">
+     <span class="t">10:30</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%98%AA%E3%81%8F%E3%82%89%E3%81%97%E3%81%AE%E4%BB%8A%E6%98%94%E9%A4%A8" target="_blank" rel="noopener">大阪生活今昔馆</a> <span class="tag star">⭐ 必逛</span>
+      <small>在「天神橋筋六丁目」站的大楼 8 楼，整层是一个 1:1 复原的江户末期大阪街区，天花板还会随一天的时间变色；门票 600 日元，租和服 500 日元可以穿着在里面走。一圈约 1 小时</small><button class="info-btn" type="button" data-target="info-konjyakukan" aria-expanded="false" aria-label="大阪生活今昔馆简介">ⓘ</button><div class="info-panel" id="info-konjyakukan" hidden><p>正式名「大阪くらしの今昔館」，是日本第一家以「居住历史与文化」为主题的博物馆，2001 年开馆，由大阪市立住まいのミュージアム运营。9 楼是按江户末期（天保年间）大阪实际街景 1:1 复原的「町家」街区，天花板用灯光模拟从早到晚的天色变化，可以走进店铺、澡堂、长屋。8 楼是明治、大正、昭和时期的近代大阪家居展。开馆 10:00–17:00，周二休，门票 600 日元，和服体验另收 500 日元、需现场排号。</p></div>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 楼下就是天神桥筋商店街</span></div>
+    <div class="tl">
+     <span class="t">12:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%A5%9E%E6%A9%8B%E7%AD%8B%E5%95%86%E5%BA%97%E8%A1%97" target="_blank" rel="noopener">天神桥筋商店街</a> 午饭 <span class="tag star">🍴 午饭</span>
+      <small>日本最长的一条商店街，2.6 公里、600 多家店，本地人买菜就在这；比黑门市场便宜、也不用挤。中午随便挑家定食或乌冬，吃完顺路买点水果回酒店</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚇 地铁 25 分钟 + 步行 12 分钟（今昔馆 → 浪速之汤，约 4 公里）</span></div>
+    <div class="tl">
+     <span class="t">14:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89%E3%81%AA%E3%81%AB%E3%82%8F%E3%81%AE%E6%B9%AF" target="_blank" rel="noopener">天然温泉 浪速之汤</a> <span class="tag star">♨️ 泡汤</span>
+      <small>从地下 659 米抽上来的天然温泉，露天池、碳酸泉、桑拿都有，毛巾现场买；平日 750 日元、周末 850 日元，泡完在休息区躺一会儿。<b>有纹身的人进不去</b>，注意一下。<b>怎么去</b>：今昔馆就在「天神橋筋六丁目」站上盖；浪速之汤在長柄西，最近的地铁站下来还要走 12 分钟。<b>泡汤前别先走废腿——从今昔馆直接打车 10 分钟（约 1,300 日元）最省事</b>，坐地铁要换一次、再走一段，省不了多少钱</small><button class="info-btn" type="button" data-target="info-naniwanoyu" aria-expanded="false" aria-label="浪速之汤简介">ⓘ</button><div class="info-panel" id="info-naniwanoyu" hidden><p>大阪市北区長柄西 1-7-31 的「天然温泉 なにわの湯」，源泉是地下 659 米涌出的弱碱性单纯温泉（低渗性・弱アルカリ性・低温泉），不加温不加水的挂流。露天区有岩风吕、壺汤、寝汤，室内有碳酸泉、白汤、盐桑拿与蒸汽桑拿。营业 10:00–次日 1:00（最后入场 24:30），每月第 2、4 个周二休。入浴料平日 750 日元、周末 850 日元，毛巾另计。场内禁止纹身者入浴，馆内有餐厅和休息室。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">16:00</span>
+     <div class="tx">
+      回酒店歇一会儿 <span class="tag">🛋 缓冲</span>
+      <small>泡完汤人最松，回柏典躺一小时再出门；也可以顺路去梅田的百货地下把伴手礼先买了，明天早上不用赶</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚇 地铁约 20 分钟（到「動物園前」或「恵美須町」）</span></div>
+    <div class="tl">
+     <span class="t">18:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E4%B8%96%E7%95%8C%20%E3%83%93%E3%83%AA%E3%82%B1%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C" target="_blank" rel="noopener">新世界 · 通天阁</a> 晚饭 <span class="tag star">🍴 晚饭</span>
+      <small>大阪最「土」的一片老街区，通天阁底下全是串炸店，招牌挂得密密麻麻；点串炸记住<b>「酱汁只能蘸一次」</b>，店家会盯着。吃完抬头看通天阁亮灯，比道顿堀更有旧大阪的味道</small><button class="info-btn" type="button" data-target="info-shinsekai" aria-expanded="false" aria-label="新世界简介">ⓘ</button><div class="info-panel" id="info-shinsekai" hidden><p>新世界建于 1912 年，仿巴黎与纽约规划，通天阁是其中心地标，现塔为 1956 年重建的第二代，高 108 米，塔顶的「Billiken 福神」被认为是招好运的吉祥物。这一带在战后成为大阪平民饮食与娱乐的中心，串炸（串カツ）店最集中。串炸的规矩是「ソースの二度漬け禁止」——公共酱汁盆只能蘸一次，吃之前先蘸、咬过的不能再蘸。塔的观景台门票另计，营业到 21:30 前后。</p></div>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">20:30</span>
+     <div class="tx">
+      回酒店 <span class="tag">🌙 收尾</span>
+      <small>地铁回柏典约 20 分钟；今天把行李按「带走／寄存」分好，明天 12:40 到机场还车，早上时间不多</small>
+     </div>
+    </div>
+    <div class="tl hotel">
+     <span class="t">🏨</span>
+     <div class="tx"><b>夜 7 · 大阪 柏典</b><span class="sub">12/23 回程第二晚（总第 4 晚）· 车一整天停在酒店车库，明天一早退房往伏见、宇治</span></div>
+    </div>
+   </div>
+  </div>
+
+
+  <div class="card day">
+   <div class="day-head">
+    <div class="day-num"><span class="d">12.24</span><span class="w">周四</span></div>
+    <div style="flex:1">
+     <div class="day-title">伏见稻荷 · 宇治 · 还车 · CZ390 回程</div>
+     <div class="day-route">自驾约 3 小时 · 大阪 → 伏见 → 宇治 → KIX · 15:40 起飞</div>
+    </div>
+    <span class="day-toggle" aria-hidden="true">▾</span>
+   </div>
+
+   <div class="daymap">
+    <div class="daymap-bar">
+     <button class="dm-toggle" type="button"
+      data-src="https://maps.google.com/maps?saddr=Hotel%20The%20Mitsui%20Kyoto&daddr=Kansai%20International%20Airport&waypoints=Fushimi%20Inari%20Taisha%7CUji%7CByodo-in&output=embed">🗺️ 展开今日路线地图</button>
+     <span class="dm-note">大阪 → 伏见稻荷 → 宇治 → 关西机场 · 全天车程约 3 小时</span>
+     <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=Hotel%20The%20Mitsui%20Kyoto&destination=Kansai%20International%20Airport&travelmode=driving&waypoints=Fushimi%20Inari%20Taisha%7CUji%7CByodo-in" target="_blank" rel="noopener">Google 导航 ↗</a>
+    </div>
+    <div class="dm-frame"></div>
+   </div>
+
+   <div class="day-body">
+    <div class="tl">
+     <span class="t">07:30</span>
+     <div class="tx">
+      退房 · 大阪出发 <span class="tag star">🧳 退房</span>
+      <small>最后一天往东走，顺路把伏见稻荷和宇治串起来；行李全部装车，不再回酒店</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 50 分钟（大阪 → 伏见）</span></div>
+    <div class="tl">
+     <span class="t">08:40</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E4%BC%8F%E8%A6%8B%E7%A8%B2%E8%8D%B7%E5%A4%A7%E7%A4%BE%E9%A7%90%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener">伏见稻荷大社 停车场</a> <span class="tag star">⭐ 必逛</span>
+      <small>从大阪走名神 → 京滋 bypass，约 50 分钟到伏见；神社旁有收费停车场（约 500–1000 日元/次）。早上 9 点前千本鸟居几乎没人，是全程最好拍的时刻</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行 + 爬山 约 60 分钟</span></div>
+    <div class="tl">
+     <span class="t">09:00</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E6%9C%AC%E9%B8%9F%E5%B1%85" target="_blank" rel="noopener">千本鸟居</a> 到四辻 <span class="tag star">📷 拍照</span>
+      <small>从山脚一路盘上去，走到四辻（约 30 分钟）就能俯瞰京都盆地；时间紧到这里折返即可，全程山顶要 2–3 小时，今天赶不及</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 30 分钟（伏见 → 宇治）</span></div>
+    <div class="tl">
+     <span class="t">10:40</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%87%E6%B2%BB" target="_blank" rel="noopener">宇治</a> · 平等院 <span class="tag star">🎫 需购票</span>
+      <small>宇治桥一带吃抹茶荞麦、抹茶甜点当早午茶；平等院凤凰堂是 10 日元硬币和 1 万日元纸币上的建筑，池对岸看过去最像</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚶 步行约 10 分钟</span></div>
+    <div class="tl">
+     <span class="t">11:40</span>
+     <div class="tx">
+      <a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E5%AE%87%E6%B2%BB%E4%B8%8A%E7%A5%9E%E7%A4%BE" target="_blank" rel="noopener">宇治上神社</a> <span class="tag star">🎫 免费</span>
+      <small>日本现存最古老的神社本殿，藏在住宅区里；和宇治神社连着走，两处加起来 30 分钟，逛完直接上路</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚗 自驾约 1 小时 40 分（宇治 → 关西机场）</span></div>
+    <div class="tl">
+     <span class="t">12:40</span>
+     <div class="tx">
+      自驾 宇治 → 关西机场 <span class="tag star">🚗 去机场</span>
+      <small>走第二京阪 → 阪神高速湾岸线，约 1 小时 40 分；12 月下旬年末返乡车流大，路上顺便解决午饭（便利店或服务区），导航实时看路况。<b>时间很紧，这一段别停太久：最多在「草津 PA」或「大津 SA」停 15 分钟，上车就走</b>——15:00 到柜台才算安全，14:20 必须还完车</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">⛽ 加油 + 还车 约 30 分钟</span></div>
+    <div class="tl">
+     <span class="t">14:20</span>
+     <div class="tx">
+      Bekobe 车行 还车 <span class="tag star">🚗 还车</span>
+      <small>还车前在机场附近加满油（满油还车条款），留好加油小票；车行通常有接驳车送到 T1，约 10 分钟。当面确认车况、ETC 账单、有无罚单</small>
+     </div>
+    </div>
+    <div class="tl-gap"><span class="gt"></span><span class="chip">🚐 接驳车 + 值机安检 约 40 分钟</span></div>
+    <div class="tl">
+     <span class="t">15:00</span>
+     <div class="tx">
+      关西机场 T1 值机 <span class="tag star">⚠️ 赶时间</span>
+      <small>CZ390 15:40 起飞，值机柜台一般起飞前 60 分钟关闭——15:00 到柜台已经很紧，路上千万别再耽搁。南航柜台在国际出发 4 楼</small>
+     </div>
+    </div>
+    <div class="tl">
+     <span class="t">15:40</span>
+     <div class="tx">
+      <b>KIX ✈ 广州白云 · CZ390</b>
+      <small>大阪关西 T1 → 广州白云 T2，飞行约 4 小时 10 分；落地后取行李 + 入境约 40 分钟</small>
+     </div>
+    </div>
+   </div>
+  </div>
+
+
+ </section>
+
+
+ <!-- ============ 停车安排 ============ -->
+ <section id="parking">
+  <h2 class="sec">🅿️ 停车安排</h2>
+  <div class="sec-sub">全程 8 天，只有 5 次真正需要「找车位」；其余时间车都停在酒店或固定停车场不动（<b>12/20、12/23 两天整天不动</b>，全天打车 + 地铁）</div>
+
+  <div class="pk-rule">
+   <div class="pk-rule-t">先记住三条规则</div>
+   <ol>
+    <li><b>大阪、京都中心区别开进巷子。</b>京都麸屋町通、祇园一带单行道密布、路宽不到 4 米，奇骏（车宽 1.84 米）进去会进退两难。车停在主干道旁的月租/投币场，剩下的走路或打车。</li>
+    <li><b>优先选「24 小时封顶」的场。</b>日本投币场很多是 20 分钟 200–300 日元不封顶，停一晚能吃掉 5000 日元。订场时看板上有没有「最大料金」字样。</li>
+    <li><b>进场先拍照，出库先缴费。</b>多数场是「先停车、走时在精算机付」，忘了付闸机会拦住；部分场支持信用卡，但乡下小场只收千元钞和硬币，车上常备零钱。</li>
+   </ol>
+  </div>
+
+  <div class="pk-list">
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/17 周四</span><span class="pk-t">关西机场 → 大阪柏典</span><span class="pk-fee">约 2,500 日元/晚</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>停哪</b><span>柏典酒店自营/合作停车场（提车前让车行或酒店确认车位，市中心酒店车位常需预约）</span></div>
+     <div class="pk-row"><b>怎么停</b><span>从机场走阪神高速湾岸线进城，导航直接设酒店；到门口先把行李和人在大堂放下，再去停车，别在门口死等</span></div>
+     <div class="pk-row"><b>备选</b><span>酒店满位时停附近的 Times / 三井のリパーク 24 小时封顶场，步行 5 分钟内，一晚约 2,000–3,000 日元</span></div>
+    </div>
+   </div>
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/18 周五</span><span class="pk-t">环球影城 USJ</span><span class="pk-fee">约 3,000 日元</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>停哪</b><span>影城<b>官方停车场</b>就在园区东南侧，普通车一日 3,000 日元起；跟着「ユニバーサル・スタジオ・ジャパン」的指示牌走，别停到 CityWalk 的短时场（按小时计、贵得多）</span></div>
+     <div class="pk-row"><b>怎么停</b><span>8:00 前到，入口排队但车位充足；进闸取券、停好步行 5–8 分钟到正门。<b>出闸前先在馆内精算机付费</b>，周末与旺季会加价</span></div>
+     <div class="pk-row"><b>晚上</b><span>17:40 前开回柏典车库，车当天不再动；去桃太郎、道顿堀全部步行，喝酒也不影响</span></div>
+    </div>
+   </div>
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/19 周六</span><span class="pk-t">吉卜力公园 → 京都</span><span class="pk-fee">约 1,000 + 京都 3 晚</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>中途休息</b><span>去程 <b>養老 SA</b>（名神下り，大阪出发 1 小时、约 8:50 到，停 15 分钟）；回程 <b>草津 PA</b>（名神上り，长久手出发 1 小时 15 分、约 17:35 到，停 10 分钟，只上厕所不吃饭）。两个都是大站，厕所、便利店、热饮都有，冬天晚上路面可能结冰，过了草津把速度降下来</span></div>
+      <div class="pk-row"><b>吉卜力</b><span>园区本身<b>没有专用停车场</b>，只能停「爱·地球博纪念公园」的官方场：北1（850 台，最近，北口步行 10–15 分钟）、北2（300 台）、东（570 台，<b>只在周六日开</b>，最空）、西（390 台）、南（360 台）。<b>周六属拥挤期 1,000 日元/次</b>（平日 500），1.5 小时内免费，园内有事前精算机，出库前先付。<b>北1 周六 9:30 左右就会满</b>，所以 10:00 到场时要跟着沿路电光板走，满了直接进北2 或东</span></div>
+     <div class="pk-row"><b>路上</b><span>大阪到长久手约 175 公里、2 小时 10 分，走名神 → 新名神 → 东名；中途在「養老 SA」或「鞍ヶ池 PA」歇一次，别一口气开到底</span></div>
+     <div class="pk-row"><b>京都</b><span>16:00 出园、18:20 左右进城，直接停麸屋町通周边的 24 小时封顶场（见下一张）；后半程走夜路，12 月山区段可能结冰，放慢</span></div>
+    </div>
+   </div>
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/20 周日</span><span class="pk-t">东山一线 · 车不动，全程打车</span><span class="pk-fee">0 日元（打车约 2,100）</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>停哪</b><span>车停在麸屋町通旁的封顶场不动，一整天不挪；今天去的地方<b>没有一个值得开车</b></span></div>
+     <div class="pk-row"><b>为什么不开</b><span>清水寺境内没有停车场，最近的市营「清水坂観光駐車場」1,600 日元/日、只有 59 位，周日 10 点后基本满，下车还要爬 8 分钟坡；寺町通是单行道，鸠居堂门口无停车位。全程坡道 + 石板路，走路比挪车快</span></div>
+     <div class="pk-row"><b>怎么走</b><span>09:10 打车去清水寺（约 1,200 日元，12 分钟）→ 全程步行下坡到建仁寺 → 17:40 从祇园白川打车回麸屋町（约 900 日元，8 分钟）。两家店之间步行 600–900 米</span></div>
+     <div class="pk-row"><b>兜底</b><span>万一非开车不可：产宁坂停「くるっとパーク妙法院前」（24 小时封顶 1,300），鸠居堂停「くるっとパーク柳馬場御池」（3 小时封顶 1,000），步行各 6–10 分钟</span></div>
+    </div>
+   </div>
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/19–12/21</span><span class="pk-t">京都住宿 3 晚 · 车停哪</span><span class="pk-fee">约 4,500–7,500 日元</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>停哪</b><span>俵屋在麸屋町通姉小路上る，巷宽不到 4 米、<b>旅馆门口停不了车</b>。三个选择：①<b>先让俵屋代找合作车位</b>（最省事，很多町家旅馆有固定月租位）②御池通、押小路通沿线的 24 小时封顶投币场，步行 5–8 分钟，一晚 1,500–2,500 日元 ③「京都市鴨東駐車場」一类市营场兜底，但贵（1 日 3,980）</span></div>
+     <div class="pk-row"><b>怎么停</b><span>12/19 停好车，<b>12/20 一整天不开</b>；12/21 上午只开 15 分钟到南禅寺旁的菊水（带行李），到了就停住；12/22 才正式上路</span></div>
+     <div class="pk-row"><b>注意</b><span>麸屋町通本身禁止路边停车、且是单行；<b>导航千万别设「麸屋町通」或旅馆地址</b>，会把你导进巷口卡住。设停车场的具体地址，人在御池通下车、行李让旅馆到巷口接</span></div>
+    </div>
+   </div>
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/21 周一</span><span class="pk-t">南禅寺 · 银阁寺 · 永观堂</span><span class="pk-fee">约 2,000 日元</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>南禅寺</b><span>「南禅寺駐車場」就在三门旁，1 小时约 600 日元；12 月红叶尾期人流仍大，10 点前到</span></div>
+     <div class="pk-row"><b>哲学之道</b><span>这段不开车——南禅寺停好车，沿疏水走上去约 30 分钟，走到银阁寺再回来取车，或打车回</span></div>
+     <div class="pk-row"><b>银阁寺</b><span>「銀閣寺前駐車場」小型场，旺季排队；若已步行到银阁寺，建议直接从银阁寺打车回南禅寺取车，省一次挪车</span></div>
+    </div>
+   </div>
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/22 周二</span><span class="pk-t">西芳寺 · 岚山</span><span class="pk-fee">约 1,500–2,500 日元</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>西芳寺</b><span><b>寺内没有停车场</b>。停「苔寺駐車場」或周边投币场，步行 5–10 分钟；苔寺一带路窄，别开进参道</span></div>
+     <div class="pk-row"><b>岚山</b><span>「嵐山駐車場」或「天龍寺駐車場」，1 小时 600–1,000 日元、有封顶；12 月淡季好停，红叶季这里是地狱</span></div>
+     <div class="pk-row"><b>回大阪</b><span>从岚山走名神高速，约 50 分钟；柏典车位沿用 12/17 那次的安排，回程前跟酒店说一声保留</span></div>
+    </div>
+   </div>
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/23 周三</span><span class="pk-t">大阪市内 · 车不动</span><span class="pk-fee">0 日元</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>停哪</b><span>就停在柏典酒店车库，一整天不挪；这天的酒店停车费已经含在 12/22 那次里</span></div>
+     <div class="pk-row"><b>怎么走</b><span>全天靠地铁：柏典 → 天神橋筋六丁目（今昔馆）→ 浪速之汤 → 新世界，一张 ICOCA 刷到底，单程 180–280 日元</span></div>
+     <div class="pk-row"><b>备选</b><span>浪速之汤在住宅区，地铁下来要走 12 分钟或换巴士；打车从中之岛过去约 15 分钟、1,500 日元上下，四个人打车更划算</span></div>
+    </div>
+   </div>
+
+   <div class="pk">
+    <div class="pk-h"><span class="pk-d">12/24 周四</span><span class="pk-t">伏见 · 宇治 → 还车</span><span class="pk-fee">约 1,500 日元</span></div>
+    <div class="pk-b">
+     <div class="pk-row"><b>伏见稻荷</b><span>神社旁「伏見稲荷大社駐車場」，约 500–1,000 日元/次；9 点前到车位充足，之后要排队</span></div>
+     <div class="pk-row"><b>宇治</b><span>「宇治市営駐車場」或平等院旁的投币场，1 小时约 300–600 日元；停完步行到平等院 5 分钟</span></div>
+     <div class="pk-row"><b>还车</b><span>14:20 到 Bekobe 关西机场店还车，<b>还车前加满油</b>（车行多半要求满油还车，机场周边有加油站，预留 15 分钟）</span></div>
+    </div>
+   </div>
+
+  </div>
+
+  <div class="pk-sum">
+   <div class="pk-sum-t">全程停车预算</div>
+   <table class="pk-tb">
+    <tr><th>项</th><th>金额</th></tr>
+    <tr><td>大阪柏典 4 晚（12/17、18、22、23）</td><td>约 10,000 日元</td></tr>
+    <tr><td>京都 3 晚（俵屋 2 + 菊水 1）</td><td>约 4,500–7,500 日元</td></tr>
+    <tr><td>景点零散停车（环球影城 3,000 + 南禅寺 + 苔寺 + 岚山 + 伏见 + 宇治）</td><td>约 7,000–8,500 日元</td></tr>
+    <tr><td>12/20 东山一线打车（往返约 2,100 日元，不算停车）</td><td>约 2,100 日元</td></tr>
+    <tr class="pk-total"><td>合计（停车 + 12/20 打车）</td><td><b>约 21,500–26,000 日元</b></td></tr>
+   </table>
+   <div class="pk-note">车上常备 1,000 日元零钞和 100 日元硬币——乡下小场和寺庙停车场多数只收现金，且精算机不找大钞。</div>
+  </div>
+ </section>
+
+
+ <!-- ============ 购物 · 桃太郎 ============ -->
+ <!-- ============ 交规与红绿灯 ============ -->
+ <section id="rules">
+  <h2 class="sec">🚦 交规与红绿灯</h2>
+  <div class="sec-sub">日本靠左行驶、路口规则与国内差别不小；下面这十条是自驾最容易踩坑的地方，提车后先过一遍</div>
+
+  <div class="tr-lights">
+   <div class="tr-light">
+    <div class="tr-lamp g"></div>
+    <div class="tr-name">青（绿）</div>
+    <div class="tr-jp">青信号</div>
+    <div class="tr-do">可以走，但右转时让直行和对向车</div>
+   </div>
+   <div class="tr-light">
+    <div class="tr-lamp y"></div>
+    <div class="tr-name">黄</div>
+    <div class="tr-jp">黄信号</div>
+    <div class="tr-do">原则上要停；已贴近停止线、急刹反而不安全时才通过</div>
+   </div>
+   <div class="tr-light">
+    <div class="tr-lamp r"></div>
+    <div class="tr-name">红</div>
+    <div class="tr-jp">赤信号</div>
+    <div class="tr-do">不得越过停止线；右转箭头亮起时才能右转</div>
+   </div>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">1. 黄灯不是「加速通过」<small>全程最容易吃罚单的一条</small></div>
+   <ul class="tr-ul">
+    <li>日本黄灯<strong>原则上是「停」</strong>，不是国内习惯的「能过就过」。法规原文的例外只有一种情况——<b>车已经贴近停止线、无法安全停下</b>，这时才允许继续通过。<span class="tr-jp-quote">「停止位置に近接しているため安全に停止することができない場合を除く」（道路交通法施行令 第 2 条）</span></li>
+    <li>实操：快到路口时提前松油门，黄灯亮起就刹停。急刹被后车追尾在日本是后车责任，但闯黄被拍到是你自己的问题。</li>
+    <li>日本路口的黄灯普遍只有 2–3 秒，比国内短，别按国内节奏估算。</li>
+   </ul>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">2. 右转箭头：红灯也能走<small>日本右转的特殊设计</small></div>
+   <ul class="tr-ul">
+    <li>主灯是红、但<b>绿色右转箭头（右折矢印）亮着</b>时，可以按箭头方向右转——这是日本解决「右转等对向直行」拥堵的常见做法，等于给你一段专属通行时间。</li>
+    <li>反过来：<b>没有箭头就不能动</b>。红灯时即使对向一辆车都没有，也不能右转，必须等箭头或绿灯。</li>
+    <li>箭头亮起时通常只有十几秒，提前把车摆到位、方向盘打好，别等亮了才慢慢挪。</li>
+    <li>有些路口是「时差式」：先放直行、再单独放右转箭头。看到主灯变红不要慌，箭头马上就来。</li>
+   </ul>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">3. 闪烁信号：红闪=停车，黄闪=慢行</div>
+   <table class="tr-tb">
+    <tr><th>信号</th><th>含义</th></tr>
+    <tr><td>红闪<br><span style="font-weight:400;color:var(--ink3);font-size:11px">赤の点滅</span></td><td>必须在停止线前<b>完全停住</b>（不是减速），确认左右安全后再走。多见于深夜、郊区小路、医院/消防署门口</td></tr>
+    <tr><td>黄闪<br><span style="font-weight:400;color:var(--ink3);font-size:11px">黄の点滅</span></td><td>不必停车，但要减速慢行、注意交叉方向。黄闪的路口通常另一方向是红闪，<b>对方会停下来让你</b>，但别赌</td></tr>
+   </table>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">4. 「止まれ」必须停稳<small>日本独有的强制停车</small></div>
+   <ul class="tr-ul">
+    <li>红色倒三角的「<b>止まれ</b>」（或英文 STOP）标志，以及路面上白色的停止线，意味着<b>车轮必须完全停住</b>，哪怕视野里一辆车都没有。</li>
+    <li>不停稳就滑过去，在日本是明确的违规（<b>一時不停止</b>），罚款约 7,000 日元、扣 2 分。住宅区小巷口这种标志极多，京都、大阪的老街区尤其密集。</li>
+    <li>停稳后要「左右左」看两遍再起步；很多小巷是单行道，出口方向可能和你以为的相反。</li>
+   </ul>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">5. 右转要让：直行、对向、行人<small>三种对象，一个都不能抢</small></div>
+   <ul class="tr-ul">
+    <li>绿灯右转时，要让<b>对向直行车</b>和<b>正在过马路的行人</b>先走。日本行人过街的优先级极高，绿灯右转撞到行人是全责。</li>
+    <li>右转要「小转弯」——贴着路口中心内侧转，不能像国内那样大弯切到对向车道。</li>
+    <li>左转是「小转弯」贴左边缘，但同样要让<b>横穿的行人和自行车</b>。日本自行车常走人行道，左转时左边突然窜出自行车是典型事故。</li>
+   </ul>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">6. 行人信号与「斜穿」<small>看清是给车还是给人</small></div>
+   <ul class="tr-ul">
+    <li>行人信号是<b>两灯（红人/绿人）</b>，没有倒计时读秒，绿人开始闪就表示马上要变红，这时不要再起步。</li>
+    <li>有些路口是「<b>行人车辆分离式</b>」（歩車分離）：所有车全红、行人四方向（含斜穿）一起走。这时你的车道是红灯，别以为可以右转。</li>
+    <li>没有信号灯的人行横道，行人站在路边准备过街时<b>必须让行</b>，这是法规义务，不是礼貌。</li>
+   </ul>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">7. 靠左行驶：三个最容易错的动作</div>
+   <table class="tr-tb">
+    <tr><th>场景</th><th>正确做法</th></tr>
+    <tr><td>起步</td><td>出停车场/加油站右转上主路是「跨到对向」的感觉，先在心里默念「贴左边」，第一次最好有人下车看着</td></tr>
+    <tr><td>路口转弯</td><td>左转是小弯贴左，右转是跨过对向车道的大弯；雨刷杆和转向灯杆位置也是反的，打灯容易打成雨刷</td></tr>
+    <tr><td>高速</td><td>超车道在右侧，正常行驶走左侧车道；不要长时间占右道</td></tr>
+   </table>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">8. 铁路道口：必须停、必须开窗听</div>
+   <ul class="tr-ul">
+    <li>日本法规要求道口前<b>停车、开窗确认</b>（踏切では窓を開けて音を聞く）。虽然近年部分道口放宽，但自驾游客一律照做最安全。</li>
+    <li>栏杆开始下降、警铃响时<b>绝对不能抢</b>；道口内抛锚要立刻按下旁边的红色「非常按钮」并离开车辆。</li>
+    <li>本行程 12/22 岚山一带会经过不少小铁道口，岚电（岚山本线）在住宅区里穿行，注意地面没有护栏的路段。</li>
+   </ul>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">9. 酒驾、手机、灯光：三条零容忍</div>
+   <ul class="tr-ul">
+    <li><b>酒驾零容忍</b>：日本对「酒気帯び」几乎不设宽容值，一杯啤酒就可能超标；同车乘客、提供酒的人也会被追责（連座）。晚上在道顿堀喝酒，车就留在酒店。</li>
+    <li><b>开车看手机</b>：手持手机通话、看屏幕都违规，罚款可到 1.8 万日元并扣分；导航请用支架固定、出发前设好。</li>
+    <li><b>灯光</b>：12 月天黑早，16:30 后就该开灯；隧道、雨天必开。日本不允许只开雾灯或日行灯代替大灯。</li>
+   </ul>
+  </div>
+
+  <div class="tr-card">
+   <div class="tr-card-t">10. 高速与一般道：限速比你想的低</div>
+   <table class="tr-tb">
+    <tr><th>道路</th><th>限速</th></tr>
+    <tr><td>一般道</td><td>多为 40–60 km/h，住宅区常标 30；路面画着「30」的白色数字就是硬限速</td></tr>
+    <tr><td>高速（名神、新名神等）</td><td>法定 100 km/h（部分区间 120），但 12 月山区段遇雨雪会临时降速，看电子屏</td></tr>
+    <tr><td>匝道、隧道</td><td>40–60 km/h，隧道内变道、超车都违规</td></tr>
+   </table>
+   <ul class="tr-ul" style="margin-top:8px">
+    <li>日本实际上「车流速度」常高于标牌，但<b>不要跟车流学</b>——测速（オービス）多藏在高速匝道和隧道口，罚单会追到租车行再转给你。</li>
+    <li>高速上不要随意变道、不要跟太近；ETC 车道保持 20 km/h 以内通过。</li>
+   </ul>
+  </div>
+
+  <div class="tr-warn">
+   <div class="t">⚠️ 万一被警察拦下（職務質問/交通停止）</div>
+   靠左打转向灯、在安全处停车、熄火，<b>双手放在方向盘上等警察过来</b>，不要自己下车。出示香港驾照 + IDP + 护照。语言不通就用手势，或打开翻译 App；不要辩解、不要塞钱（这是重罪）。日本的交通罚则分「青切符」（简易程序，缴罚款了事）和「赤切符」（刑事程序，必须出庭），游客遇到赤切符一定要立刻联系租车行和使领馆。
+  </div>
+ </section>
+
+ <section id="shopping">
+  <h2 class="sec">👖 买桃太郎牛仔裤</h2>
+  <div class="sec-sub">大阪、京都都有直营店，不用专程跑冈山；三家店的差别在「能不能看到手织机」和「款式齐不齐」</div>
+
+  <div class="shop-list">
+
+   <div class="shop">
+    <div class="shop-h">
+     <span class="shop-tag">首选 · 顺路</span>
+     <span class="shop-n">MOMOTARO JEANS 大阪店</span>
+    </div>
+    <div class="shop-meta">大阪市西区北堀江 1-12-10 · 11:00–20:00 · 年末年始休</div>
+    <div class="shop-body">
+     <p>在<b>北堀江</b>（当地叫 Orange Street 一带），从道顿堀走过来 12 分钟、地铁「四ツ橋」或「西大橋」站更近。<b>已经排进 12/18 下午 16:30</b>，道顿堀逛完直接过去，买完再回法善寺横丁吃饭。</p>
+     <p>存货 2,000 本以上，铜丹、出陣、VINTAGE 三个系列齐全，尺码从 28 到 40 基本都有。店里能用老式缝纫机<b>现场改裤长</b>，等 20–30 分钟，改完直接穿走。周边还有不少选货店和咖啡馆，可以顺路逛。</p>
+    </div>
+   </div>
+
+   <div class="shop">
+    <div class="shop-h">
+     <span class="shop-tag alt">备选 · 京都</span>
+     <span class="shop-n">MOMOTARO JEANS KYOTO</span>
+    </div>
+    <div class="shop-meta">京都市东山区新门前通大和大路东入梅本町 256-2 · 10:00–19:00 · 年末年始休</div>
+    <div class="shop-body">
+     <p>在<b>祇园白川旁边</b>，紧邻 12/20 东山一线的终点。如果大阪店没挑到合适的尺码，12/20 傍晚从祇园走回来时正好路过——白川那条石板路往北走 3 分钟就到。</p>
+     <p>店面比大阪店小，但京都限定款（如「京都紋付き グラデーション」）只在这里和官网有。缺点是不一定有全部尺码，遇到合适的就先买，别赌第二天。</p>
+    </div>
+   </div>
+
+   <div class="shop">
+    <div class="shop-h">
+     <span class="shop-tag dim">朝圣 · 需绕路</span>
+     <span class="shop-n">児島味野本店（冈山仓敷）</span>
+    </div>
+    <div class="shop-meta">岡山県倉敷市児島味野 1-12-17 · 10:00–19:00 · 年末年始休</div>
+    <div class="shop-body">
+     <p>日本国产牛仔裤的发源地，整条「児島ジーンズストリート」400 米里有 30 多家牛仔店。本店里有一位匠人用改装过的西阵织机<b>手织丹宁</b>，一天只能织 80 厘米、一条面料要 3–4 天，可以现场看。</p>
+     <p>但从你们现在的行程过去不划算：大阪到児島单程约 2 小时（新干线到冈山再换 JR 瀬戸大橋線），来回 4 小时起，得占掉一整天。12/23 你们留在市区是刻意留白，不建议为这个改；真想看，等下次专程去山阴或冈山那一带时再排。</p>
+    </div>
+   </div>
+
+  </div>
+
+  <div class="shop-guide">
+   <div class="shop-guide-t">进店前先搞清楚这四件事</div>
+   <table class="shop-tb">
+    <tr><th>系列</th><th>特点</th><th>价位</th></tr>
+    <tr><td><b>铜丹 #100 / #200</b></td><td>主力线，14.7oz 特浓蓝，直筒 / 锥形；最百搭，入门首选</td><td>约 2.2–2.8 万日元</td></tr>
+    <tr><td><b>出陣</b></td><td>带白色布边（selvedge），用旧织机慢速织，落色更立体</td><td>约 3–3.8 万日元</td></tr>
+    <tr><td><b>VINTAGE</b></td><td>复刻 40–50 年代版型，细节最讲究，裤型偏宽松</td><td>约 3.5–4.5 万日元</td></tr>
+    <tr><td><b>NATURAL INDIGO</b></td><td>手织 + 天然蓝染，产量极低，通常要预订</td><td>8 万日元以上</td></tr>
+   </table>
+   <ul class="shop-ul">
+    <li><b>尺码偏小、裤长统一 34 英寸。</b>日本腰围比国内标小一档，建议按实际腰围往上加 1–2 号；裤长出厂一律 34 英寸，必须现场改，改裤长通常免费、等 20–30 分钟。</li>
+    <li><b>先别洗。</b>特浓蓝掉色很凶，前半年尽量少洗、翻面冷水、阴干；坐下时注意浅色沙发和车座，头几次穿最好垫一下。</li>
+    <li><b>免税要带护照。</b>同一天同一店满 5,000 日元（未税）可办免税，结账时出示护照原件；免税商品原则上不能在日本境内使用，<b>裤子当场改短穿上</b>这一点一般没问题，但严谨起来可以先问店员。</li>
+    <li><b>能修一辈子。</b>桃太郎提供终身有偿修补（Lifetime Repair），裤裆磨破、膝盖开裂都能寄回日本修；保留好购买小票，回国后走官网的 repair 申请。</li>
+   </ul>
+  </div>
+ </section>
+
+ <!-- ============ 环球影城 ============ -->
+ <section id="usj">
+  <h2 class="sec">🎡 环球影城 USJ · 12/18（周五）</h2>
+  <div class="sec-sub">一天玩到关园前 · 门票提前买、整理券进门就抽、快速通行券建议一起买</div>
+
+  <div class="usj-lead">
+   <div class="usj-tile"><div class="k">开园</div><div class="v">08:30</div><div class="d">日子好会提前到 08:00，前一天看官网日历</div></div>
+   <div class="usj-tile"><div class="k">建议到场</div><div class="v">08:00 前</div><div class="d">停好车 + 过安检，开门前 30 分钟排到闸口</div></div>
+   <div class="usj-tile"><div class="k">离园</div><div class="v">16:30–17:00</div><div class="d">看完巡游走，17:40 回柏典放车吃晚饭</div></div>
+  </div>
+
+  <div class="card">
+   <div class="shop-guide-t">三种票，先搞清楚买哪张</div>
+   <table class="usj-tb">
+    <tr><th>票种</th><th>作用</th><th>价位（1 日）</th><th>要不要买</th></tr>
+    <tr class="hi"><td>1 日券<br><span style="font-weight:400;color:var(--ink3)">スタジオ・パス</span></td><td>进园 + 所有常规项目；指定日期，必须网上买</td><td>大人约 8,600–10,900 日元（浮动价，12 月旺季偏高）</td><td><b>必买</b></td></tr>
+    <tr><td>快速通行券<br><span style="font-weight:400;color:var(--ink3)">エクスプレス・パス</span></td><td>4 项或 7 项指定项目免排队，部分含任天堂区入场保证</td><td>4 项约 7,800 起、7 项约 1.4 万起（随日期浮动）</td><td><b>建议买</b>——12 月周末圣诞档，热门项目单排 90–150 分钟</td></tr>
+    <tr><td>整理券<br><span style="font-weight:400;color:var(--ink3)">エリア入場整理券</span></td><td>免费，官方 App 里抽，只决定能进任天堂区的时段</td><td>0</td><td>进门立刻抽，抽不到就进不去</td></tr>
+   </table>
+   <div class="usj-note">票价是浮动制，同一天不同渠道也会差一点；买之前先上官网日历看当天的确切价格。快速通行券和门票是<b>两笔独立的钱</b>，只买快速券进不了园。</div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+   <div class="shop-guide-t">一天的顺序：先抢两个热门区，再回头补</div>
+   <table class="usj-tb">
+    <tr><th>时间</th><th>去哪</th><th>为什么这个顺序</th></tr>
+    <tr><td>08:00</td><td>停车场 → 安检 → 闸口</td><td>8 点前到能排进第一批；安检 8:00 开始放人</td></tr>
+    <tr class="hi"><td>08:30</td><td>超级任天堂世界</td><td>开门直冲，先「马力欧赛车」再「耀西冒险」；这一区中午后基本靠整理券</td></tr>
+    <tr><td>11:00</td><td>哈利波特的魔法世界</td><td>「禁忌之旅」全场最好玩，上午排队比下午短一半</td></tr>
+    <tr><td>12:30</td><td>午饭</td><td>错峰：要么 11:30 前、要么 14:00 后，12:30 是全场高峰</td></tr>
+    <tr><td>14:00</td><td>小黄人 · 侏罗纪 · 水世界</td><td>「飞天翼龙」走单人通道省一半；水世界特技秀提前 20 分钟占位</td></tr>
+    <tr><td>16:30</td><td>巡游 · 纪念品</td><td>12 月天黑早，16:30 后园灯全亮，圣诞装饰最好看</td></tr>
+   </table>
+   <div class="usj-note"><b>必玩排序</b>（按值得排队的程度）：哈利波特禁忌之旅 → 马力欧赛车 → 飞天翼龙 → 小黄人调皮闹剧乘车游 → 好莱坞美梦过山车（敢玩倒挂的选「逆转世界」）。<b>可以放弃</b>：侏罗纪公园乘船游（冬天会湿）、大白鲨（老项目）。</div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+   <div class="shop-guide-t">六个容易踩的坑</div>
+   <ul class="tips">
+    <li><b>门票别到现场买。</b>USJ 实行指定日期电子票，现场售票窗口经常直接关闭；官方渠道是官网和官方 App，Lawson 也能买。买完把二维码存到手机相册，园内信号一般。</li>
+    <li><b>整理券是免费的，但不抽就进不去。</b>进门先用 App 扫门票绑定，再抽「エリア入場整理券」；如果当天人少会改成「无需整理券」，App 上会写。</li>
+    <li><b>12 月的周五不好惹。</b>圣诞档 + 周五，热门项目单排 90–150 分钟很正常；快速通行券的价钱当天可能比门票还贵，但一天能多玩 4–5 个项目，值不值自己算。</li>
+    <li><b>带一个能装东西的包。</b>大部分过山车要求把包存柜（投币 300–500 日元，不退），或者用园内的免费临时寄存；手机、护照随身放内袋。</li>
+    <li><b>冬天园里很冷。</b>临海、风大，12 月体感比市区低 2–3℃；排队大多在室外，羽绒 + 手套 + 暖宝宝，穿能跑能站的鞋。</li>
+    <li><b>别在园里换钱、别指望退税。</b>园内基本刷卡和 IC 卡；门票和园内消费都不能退税。</li>
+   </ul>
+  </div>
+ </section>
+
+ <!-- ============ 线香采购 ============ -->
+ <section id="incense">
+  <h2 class="sec">🕯 线香采购 · 松荣堂 + 鸠居堂</h2>
+  <div class="sec-sub">两家都在 12/20 东山一线顺路 · 步行串成一圈，不用专程跑 · 合计约 1.5–2 小时</div>
+
+  <div class="usj-lead">
+   <div class="usj-tile"><div class="k">最顺的一天</div><div class="v">12/20</div><div class="d">东山一线本来就路过产宁坂和祇园，两家零绕路</div></div>
+   <div class="usj-tile"><div class="k">要花的钱</div><div class="v">看买多少</div><div class="d">线香一盒 1,000–4,000 日元；两家都能免税</div></div>
+   <div class="usj-tile"><div class="k">营业时间</div><div class="v">10:00–18:00</div><div class="d">12/20 两家都正常营业 · 最后入店留 30 分钟试香</div></div>
+  </div>
+
+  <div class="card">
+   <div class="shop-guide-t">两家店的分工：不是二选一，是各买各的</div>
+   <table class="usj-tb">
+    <tr><th>店</th><th>在哪</th><th>买什么</th><th>时间</th></tr>
+    <tr class="hi">
+     <td><b>松荣堂 产宁坂店</b><br><span style="font-weight:400;color:var(--ink3)">京都市东山区清水3-334 青龙苑内</span></td>
+     <td>三年坂上、往八坂神社的路上，<b>12/20 走路必经</b></td>
+     <td>「ときの香」系列（<b>只有这家店有</b>）、京野菜香袋、入门线香</td>
+     <td><b>10:00–18:00</b><br>全年无休<br><span style="font-size:11px;color:var(--ink3)">075-532-5590</span></td>
+    </tr>
+    <tr class="hi">
+     <td><b>鸠居堂 本店</b><br><span style="font-weight:400;color:var(--ink3)">京都市中京区寺町姉小路上ル下本能寺前町520</span></td>
+     <td>寺町通、本能寺对面；<b>从祇园四条走过去 10 分钟</b></td>
+     <td>炼香「黑方」「梅花」、书画用墨、和纸信笺、季节香袋</td>
+     <td><b>10:00–18:00</b><br>只休 1/1–1/4<br><span style="font-size:11px;color:var(--ink3)">12/31 提前 17:00 关门 · 075-231-0510</span></td>
+    </tr>
+    <tr>
+     <td><b>松荣堂 京都本店</b><br><span style="font-weight:400;color:var(--ink3)">京都市中京区烏丸通二条上ル東側</span></td>
+     <td>乌丸通、御所南边；<b>不顺路，是备选</b></td>
+     <td>品项最全（线香、香木、匂い袋都能挑），隔壁「薫習館」免费闻香</td>
+     <td><b>9:00–18:00</b><br>年中无休（仅年始休）<br><span style="font-size:11px;color:var(--ink3)">薫習館 10:00–17:00 · 不定休</span></td>
+    </tr>
+   </table>
+   <div class="usj-note"><b>怎么选</b>：想买<b>好闻好点的日常线香 + 伴手礼</b>，产宁坂店够了，而且是东山限定款；想买<b>炼香、香木、文房</b>这种讲究的东西，去鸠居堂本店；要<b>一次买齐、慢慢试闻</b>，才需要跑京都本店——它在乌丸通，离东山 3 公里，不塞进 12/20 更省力。</div>
+   <div class="usj-note" style="margin-top:8px"><b>开车来怎么办</b>：<b>不建议</b>。清水寺境内没有停车场，最近的是市营「清水坂観光駐車場」（清水4-161-5，59 个车位，一日 1,600 日元、24 小时有人），但 12/20 是周日、又是红叶尾期，10 点后就常满，而且从那里走到三年坂还要爬坡 8 分钟。你们的车 12/19 晚上就停在麸屋町通了，当天<b>打车去清水寺（约 1,200 日元）、从建仁寺打车回</b>最省事；鸠居堂门口寺町通是单行道、也没有路边停车。</div>
+   <div class="usj-note" style="margin-top:8px"><b>12/20 当天（周日）营业核对</b>：三家店<b>都开门</b>。产宁坂店全年无休、鸠居堂只休元旦前后，周日不受影响；<b>唯一要留意的是年末调整</b>——鸠居堂 12/31 提前到 17:00 关门，松荣堂本店年始休（12/20 还早，不影响）。两家都是 10:00 开门，你们 11:30 到产宁坂店、13:00 到鸠居堂，都在营业时段正中间。</div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+   <div class="shop-guide-t">路线 A（推荐）· 12/20 东山一线顺手买</div>
+   <table class="usj-tb">
+    <tr><th>时间</th><th>地点</th><th>怎么走 / 买什么</th></tr>
+    <tr><td>09:30–11:20</td><td>清水寺</td><td>按原计划，从仁王门进去一路下坡</td></tr>
+    <tr class="hi"><td><b>11:30</b></td><td><b>松荣堂 产宁坂店</b></td><td>从清水寺下来走三年坂，<b>店就在坡道右侧青龙苑里</b>，进门先闻「ときの香」；买完继续下坡，不折返。约 20 分钟</td></tr>
+    <tr><td>12:00</td><td>二年坂 · 三年坂</td><td>接着逛，一路下到八坂神社</td></tr>
+    <tr><td>12:30</td><td>八坂神社</td><td>从西楼门出，到四条通</td></tr>
+    <tr class="hi"><td><b>13:00</b></td><td><b>鸠居堂 本店</b></td><td>从八坂神社往西走四条通，<b>到寺町通右转往北 3 分钟</b>，本能寺对面。约 30 分钟，炼香和墨在这买</td></tr>
+    <tr><td>13:40</td><td>午饭（寺町 / 锦市场一带）</td><td>鸠居堂出来就是锦市场北端，午饭在这解决最方便</td></tr>
+    <tr><td>14:40</td><td>建仁寺</td><td>从寺町走回祇园方向约 15 分钟，接回原行程</td></tr>
+   </table>
+   <div class="usj-note"><b>为什么这样排</b>：松荣堂在坡道上、只能单向走，放在下坡途中正好；鸠居堂离八坂神社只有 600 米，午饭前绕一趟不回头。<b>唯一要挪的是午饭</b>——从 12:30 推到 13:40，正好避开祇园最挤的时段。</div>
+   <div class="usj-note" style="margin-top:8px">
+    <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=%E6%B8%85%E6%B0%B4%E5%AF%BA&destination=%E5%BB%BA%E4%BB%81%E5%AF%BA&travelmode=walking&waypoints=%E6%9D%BE%E6%A0%84%E5%A0%82%20%E7%94%A3%E5%AF%A7%E5%9D%82%E5%BA%97%7C%E5%85%AB%E5%9D%82%E7%A5%9E%E7%A4%BE%7C%E9%B3%A9%E5%B1%85%E5%A0%82%20%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">📍 路线 A 全程导航（清水寺 → 松荣堂产宁坂店 → 八坂神社 → 鸠居堂 → 建仁寺）↗</a>
+   </div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+   <div class="shop-guide-t">如果真开车去：附近停车场（按距离排）</div>
+   <table class="usj-tb">
+    <tr><th>停车场</th><th>离店</th><th>费用</th><th>备注</th></tr>
+    <tr class="hi"><td><a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%B8%82%E6%B8%85%E6%B0%B4%E5%9D%82%E8%A6%B3%E5%85%89%E9%A7%90%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener"><b>京都市清水坂観光駐車場</b></a><br><span style="font-weight:400;color:var(--ink3)">东山区清水4-161-5 · 075-561-4601</span></td><td>到松荣堂产宁坂店<br>步行约 8 分钟（上坡）</td><td><b>1,600 日元/日</b><br>（1/1–1/3 为 1,920）</td><td>59 个车位、24 小时有人值守、可刷卡和电子钱包；<b>巴士和出租车优先，拥挤时会拒收私家车</b>，周日 10 点后基本满</td></tr>
+    <tr><td><a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%8B%E3%81%A3%E3%81%A8%E3%83%91%E3%83%BC%E3%82%AF%E5%A6%99%E6%B3%95%E9%99%A2%E5%89%8D" target="_blank" rel="noopener"><b>くるっとパーク妙法院前</b></a><br><span style="font-weight:400;color:var(--ink3)">东山区妙法院前町</span></td><td>到清水寺<br>步行约 10 分钟</td><td>200 日元/20 分（8–22 时）<br>24 小时封顶 1,300</td><td>清水寺南侧、离三十三间堂近；比市营场好进，但要多走一段</td></tr>
+    <tr><td><a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%8B%E3%81%A3%E3%81%A8%E3%83%91%E3%83%BC%E3%82%AF%E4%BA%94%E6%9D%A1%E5%A4%A7%E5%92%8C%E5%A4%A7%E8%B7%AF" target="_blank" rel="noopener"><b>くるっとパーク五条大和大路</b></a><br><span style="font-weight:400;color:var(--ink3)">东山区五条大和大路</span></td><td>到清水寺<br>步行约 12 分钟</td><td>平日封顶 900<br><b>周六日祝 1,900</b></td><td>12/20 是周日，按 1,900 算；位置在五条，适合先去三十三间堂</td></tr>
+    <tr class="hi"><td><a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8F%E3%82%8B%E3%81%A3%E3%81%A8%E3%83%91%E3%83%BC%E3%82%AF%E6%9F%B3%E9%A6%AC%E5%A0%B4%E5%BE%A1%E6%B1%A0" target="_blank" rel="noopener"><b>くるっとパーク柳馬場御池</b></a><br><span style="font-weight:400;color:var(--ink3)">中京区柳馬場通御池</span></td><td>到鸠居堂<br>步行约 6 分钟</td><td>200 日元/20 分<br>3 小时封顶 1,000</td><td>寺町一带最近的一批投币场之一，去鸠居堂 + 锦市场最合适</td></tr>
+    <tr><td><a class="pin" href="https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E9%83%BD%E5%B8%82%E9%B4%A8%E6%9D%B1%E9%A7%90%E8%BB%8A%E5%A0%B4" target="_blank" rel="noopener"><b>京都市鴨東駐車場</b></a><br><span style="font-weight:400;color:var(--ink3)">东山区、南座旁</span></td><td>到鸠居堂<br>步行约 12 分钟</td><td>250 日元/30 分<br>1 日券 3,980</td><td>市营、车位多，但贵；只在祇园一带全满时兜底</td></tr>
+   </table>
+   <div class="usj-note"><b>结论</b>：12/20 这天车停在麸屋町通不动，两家店全部<b>走路 + 打车</b>解决，比开车省 2,000–3,000 日元、还少走一趟坡道。上表是「万一要开车」的兜底，别当成计划。</div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+   <div class="shop-guide-t">路线 B（备选）· 12/21 或 12/22 单独跑一趟</div>
+   <table class="usj-tb">
+    <tr><th>情形</th><th>怎么走</th><th>说明</th></tr>
+    <tr><td>12/20 下雨、东山走不动</td><td>打车到寺町通（约 1,500 日元）→ 鸠居堂 → 步行 8 分钟到锦市场吃午饭</td><td>鸠居堂本店室内，雨天不受影响</td></tr>
+    <tr class="hi"><td>想一次买齐、慢慢试闻</td><td>12/22 傍晚回大阪前，从京都站坐乌丸线到<b>丸太町</b>（4 站、7 分钟）→ 松荣堂京都本店 + 薫習館</td><td>薫習館免费，能闻香、看香文化展；买完坐地铁回京都站取车，约 1 小时</td></tr>
+    <tr><td>12/21 换旅馆那天有空</td><td>南禅寺 → 打车 10 分钟到寺町 → 鸠居堂 → 走回四条</td><td>这天行程满，不建议硬塞</td></tr>
+   </table>
+   <div class="usj-note" style="margin-top:8px">
+    <a class="dm-go" href="https://www.google.com/maps/dir/?api=1&origin=%E4%BA%AC%E9%83%BD%E9%A7%85&destination=%E6%9D%BE%E6%A0%84%E5%A0%82%20%E4%BA%AC%E9%83%BD%E6%9C%AC%E5%BA%97&travelmode=transit" target="_blank" rel="noopener">📍 备选：京都站 → 松荣堂京都本店（丸太町）↗</a>
+   </div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+   <div class="shop-guide-t">买线香要知道的几件事</div>
+   <ul class="tips">
+    <li><b>两家都能免税，带护照。</b>同店当日满 5,000 日元（未税）可办，线香很轻、很容易凑到；办完会封袋，<b>离境前别拆</b>。</li>
+    <li><b>线香能不能带上飞机？</b>可以，普通线香属于普通货物，随身或托运都行；但<b>含「香木」原木片</b>的（沉香、白檀）可能被海关按植物制品查，买之前问店员要「植物检疫不要」的说明，或者干脆只买成品线香。</li>
+    <li><b>先闻再买，别按包装买。</b>两家都有试香，松荣堂可以点一小段；日式线香比想象中淡，甜香（白檀系）和苦香（沉香系）差别很大，一定要现场闻。</li>
+    <li><b>入门推荐</b>：松荣堂「ときの香」小盒（约 800–1,500 日元）、鸠居堂「梅花」炼香（约 1,500 日元）；第一次买别上大盒，先挑 2–3 种小盒回去试。</li>
+    <li><b>带回国注意</b>：线香怕潮怕压，装行李箱中间、用衣服裹一层；不要放随身包底部，容易断。</li>
+    <li><b>营业时间（已按官网核实）：</b>松荣堂产宁坂店 <b>10:00–18:00、全年无休</b>；鸠居堂本店 <b>10:00–18:00、只休 1/1–1/4</b>（12/31 提前 17:00 关门）；松荣堂京都本店 <b>9:00–18:00、仅年始休</b>，隔壁薫習館 10:00–17:00、不定休。<b>12/20 是周日，三家都正常营业</b>，不用改计划。</li>
+    <li><b>别把采购放到下午 5 点以后</b>：18:00 是打烊时间，不是最后入店时间，试香加结账至少留 30 分钟；真赶不上就顺延到 12/22 的备选路线。</li>
+   </ul>
+  </div>
+ </section>
+
+ <!-- ============ 待办清单 ============ -->
+ <!-- 已经订好/确认的事项给对应 .todo 加 data-locked="1"，页面会固定显示已完成，不受本地勾选状态影响 -->
+ <section id="todo">
+  <h2 class="sec">✅ 待办清单</h2>
+  <div class="card">
+   <div class="prog"><div class="bar"><i id="progBar"></i></div><span class="n" id="progNum">0/0</span></div>
+
+   <div class="todo-group">
+    <h3>已搞定</h3>
+    <div class="todo" data-id="flight" data-locked="1">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">1. 往返机票 · 广州 ⇄ 大阪</div>
+     <div class="det">去程 CZ389 · 12/17 09:40–14:10；回程 CZ390 · 12/24 15:40 · 2 人 · 已订</div></div>
+    </div>
+    <div class="todo" data-id="hotel-osaka" data-locked="1">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">2. 大阪 柏典 · 头两晚连住 + 回程两晚（共 4 晚）</div>
+     <div class="det">12/17、12/18 连住两晚 → 12/19 退房去京都；12/22、12/23 再连住两晚 → 12/24 退房去机场 · 已订 · 中间京都三晚的大件行李可寄存在柏典</div></div>
+    </div>
+    <div class="todo" data-id="hotel-tawaraya" data-locked="1">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">3. 京都 俵屋旅馆 · 2 晚</div>
+     <div class="det">12/19–12/21 · 已订 · 含早晚两餐</div></div>
+    </div>
+    <div class="todo" data-id="hotel-kikusui" data-locked="1">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">4. 京都 菊水 · 1 晚</div>
+     <div class="det">12/21–12/22 · 南禅寺参道 · 已订</div></div>
+    </div>
+
+    <h3>待办</h3>
+    <div class="todo" data-id="flight-time">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">5. 12/24 当天的出发时刻表</div>
+     <div class="det">CZ390 15:40 起飞，07:30 大阪退房 → 伏见稻荷 → 宇治 → 14:20 还车 → 15:00 到 T1 —— 已排进 Day 8</div></div>
+    </div>
+    <div class="todo" data-id="haruka">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">6. 香港驾照原件 + IDP 国际驾照 · 已备齐</div>
+     <div class="det">提车时三样一起给柜台：香港驾照实体卡、1949 年日内瓦公约版 IDP、护照（姓名拼写要一致）。IDP 签发后 1 年内有效，确认签发日能覆盖到 12/24 还车；香港驾照不需要再办 JAF 日文翻译件，IDP 内页自带日文对照</div></div>
+    </div>
+    <div class="todo" data-id="parking">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">6b. 预留大阪柏典车位 + 京都 3 晚停车位</div>
+     <div class="det">柏典市中心车位紧张，两段入住（12/17–19、12/22–24）都要提前跟酒店确认车位；京都三晚请俵屋代为预留麸屋町通周边的 24 小时封顶场。全程停车预算约 2.15–2.6 万日元（含影城 3,000），车上备千元钞和百元硬币</div></div>
+    </div>
+    <div class="todo" data-id="usj-ticket">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">6a. 环球影城 USJ 门票 + 快速通行券 · 12/18（周五）</div>
+     <div class="det"><b>先买 1 日券，再考虑快速通行券</b>——两张是独立的钱，只有快速券进不了园。1 日券指定日期、只能网上买（官网 / 官方 App / Lawson），12 月旺季大人约 8,600–10,900 日元浮动；快速通行券 4 项约 7,800 起、7 项约 1.4 万起，圣诞档周五热门项目单排 90–150 分钟，建议至少买 4 项、要保证进任天堂区就选含该区入场的那种。买完把二维码存进手机相册；当天进门立刻在 App 里抽超级任天堂世界的免费整理券</div></div>
+    </div>
+    <div class="todo" data-id="momotaro">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">6c. 桃太郎牛仔裤 · 12/18 傍晚大阪北堀江店</div>
+     <div class="det">玩完影城回酒店放车，18:30 走过去（20:00 关门，别拖）。先量好腰围和裤长（日本尺码偏小，按实际腰围加 1–2 号）；裤长出厂统一 34 英寸，店里免费改、等 20–30 分钟。带护照办免税（同店当日满 5,000 日元未税）。想买特定系列先上官网看有没有货，大阪店缺码时 12/20 傍晚可去京都祇园店补</div></div>
+    </div>
+    <div class="todo" data-id="ghibli">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">6d. 吉卜力公园门票 · 12/19（周六）上午 · <span style="color:var(--ok,#2f7a4d)">✅ 已买好</span></div>
+     <div class="det"><b>票种：大さんぽ券スタンダード（已买好，大仓库 10:00–11:00 入场）</b>。这张票含：吉卜力的大仓库（室内展厅）、青春之丘、どんどこ森、幽灵公主之里、魔女之谷五个区的<b>入场和户外区域</b>，以及全部餐厅、商店。<b>不含的是几个建筑的室内</b>——地球屋内部、五月与梅之家内部、哈尔的移动城堡内部、欧其诺宅邸内部，这些要「プレミアム」才能进。所以当天走法以<b>户外建筑外观、街景、拍照、吃和买</b>为主，室内省下的时间正好慢慢逛。行前只需做一件事：<b>电子票截图存相册</b>，园区信号一般。入园会随机核对买票人证件（护照可以），同行者必须和买票人同时进，票不能转给别人</div></div>
+    </div>
+    <div class="todo" data-id="incense">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">6e. 买线香 · 12/20 松荣堂产宁坂店 + 鸠居堂本店</div>
+     <div class="det">两家都在 12/20 东山一线顺路，不用专程跑：<b>11:30 松荣堂产宁坂店</b>（三年坂青龙苑内，10:00–18:00，「ときの香」只有这家有）、<b>13:00 鸠居堂本店</b>（寺町通本能寺对面，10:00–18:00，炼香「黑方」「梅花」和墨）。要带的：<b>护照</b>（两家同店满 5,000 日元可免税，办完封袋、离境前别拆）。要注意：①现场一定要试闻，日式线香偏淡，甜香和苦香差别大 ②只买成品线香，<b>别买沉香/白檀原木片</b>，回国可能被按植物制品查 ③18:00 打烊、不是最后入店，17:00 后就别去了，试香加结账要 30 分钟 ④装行李箱中间用衣服裹住，怕压断。详细路线见「🕯 线香采购」章节</div></div>
+    </div>
+    <div class="todo" data-id="icoca">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">7. 交通卡</div>
+     <div class="det">ICOCA / Suica 都行，手机钱包里直接加一张最省事；地铁、巴士、便利店通用</div></div>
+    </div>
+    <div class="todo" data-id="kimono">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">8. 确认租车细节</div>
+     <div class="det">奇骏是否为四驱/雪胎、ETC 卡是否随车、异地还车是否同店、是否含 NOC 免责；12 月跑京都北部山区建议确认雪胎</div></div>
+    </div>
+    <div class="todo" data-id="saihoji">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">9. 西芳寺（苔寺）在线预约 · 12/22 上午</div>
+     <div class="det">必须事前申込：在线申请从参拜日 2 个月前开放、到前一天 23:59 截止，参拜冥加料 4,000 日元/人起 + 每人 165 日元系统费，只能信用卡付。每天名额少、时段固定，先抢 12/22 上午的时段；13 岁以下不能进，取消 3 天前起收 50%</div></div>
+    </div>
+    <div class="todo" data-id="tawaraya-checkin">
+     <button class="box" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>
+     <div class="body"><div class="name">10. 跟俵屋、菊水确认入住与晚餐时间</div>
+     <div class="det">料理旅馆按晚餐时间安排一天，订房后邮件里通常会问；忌口也一并说明。<b>12/19 从吉卜力公园过来，18:40 才到京都</b>，请俵屋把晚餐排到 19:15 左右，并说好行李到巷口接、晚到不算 no-show</div></div>
+    </div>
+
+    <h3>大家一起加</h3>
+    <p class="todo-sync-note" id="todoSyncNote">跨设备同步未开启，这部分待办只保存在你自己的设备上。开启方式见 SKILL.md「可选：跨设备待办同步」。</p>
+    <div id="todoCustomList"></div>
+    <form class="todo-add" id="todoForm">
+     <input id="todoInput" type="text" maxlength="80" placeholder="加一条大家都能看到的待办">
+     <button type="submit">添加</button>
+    </form>
+   </div>
+  </div>
+ </section>
+
+ <!-- ============ 贴士 ============ -->
+ <section id="tips">
+  <h2 class="sec">💡 贴士</h2>
+  <div class="card">
+   <ul class="tips">
+    <li><b>吉卜力公园 · 标准券能玩到什么：</b>完全预约制，园内和各区入口都不卖票。你们买的是「大さんぽ券スタンダード」——五个区的<b>户外区域、大仓库展厅、全部餐厅和商店都能进</b>；进不去的是地球屋、五月与梅之家、哈尔的移动城堡、欧其诺宅邸的<b>室内</b>。所以当天把重心放在建筑外观、街景和拍照上，别在门口反复确认「这个能不能进」。大仓库是唯一指定入场时间的，10:00–11:00 时段、最晚 11:00 进闸，过点作废。入园会随机核对买票人证件（护照可以），同行者须同时入场，票不能转。出发前把电子票截图存相册，园区信号不稳。</li>
+    <li><b>买线香只在 12/20 一天解决：</b>松荣堂产宁坂店在三年坂上（下坡必经，10:00–18:00，「ときの香」独家）、鸠居堂本店在寺町通本能寺对面（10:00–18:00，炼香和墨）。两家都带护照办免税、都 18:00 关门、12/20 周日正常营业，但别拖到 17:00 以后。松荣堂京都本店在乌丸通、不顺路，除非要一次买齐才去。只买成品线香，别买沉香白檀原木片——回国可能被按植物制品查。</li>
+    <li><b>12/19 是全程最长的一天：</b>大阪 → 爱知长久手 → 京都，260 公里、纯车程 3 小时 20 分。<b>大仓库票面 10:00–11:00，11:00 不进闸就作废</b>——所以 6:45 起床、7:20 早饭、<b>7:50 上高速</b>，8:50 到「養老 SA」歇 15 分钟，10:00 到园区停车、10:20 进大仓库；16:00 出园，18:15 进城停好车、18:40 入住俵屋，晚餐 19:15。中途在「養老 SA」歇一次就够，别多停；12 月名神山区段可能结冰，夜路放慢。因为到得晚，<b>务必提前告知俵屋入住时间</b>，否则会被当成 no-show。</li>
+    <li><b>长途那天怎么歇：</b>12/19 和 12/24 都是 2 小时以上的连续驾驶，别指望一口气开完。<b>12/19 去程在「養老 SA」（大阪出来 1 小时）停 15 分钟、回程在「草津 PA」（长久手出来 1 小时 15 分）停 10 分钟</b>；12/24 往机场那段更紧，只在「草津 PA」或「大津 SA」停 15 分钟，上车就走。日本 SA 的餐厅普遍 7:00 开门、卖店 24 小时，早班出发也买得到热饮。</li>
+    <li><b>12/23 是刻意留白的一天：</b>前几天一直在跑，这天车停在柏典不动，全天靠地铁：上午今昔馆（600 日元）、中午天神桥筋商店街、下午浪速之汤泡汤（平日 750 日元）、晚上新世界吃串炸。体力还有余就加个「大阪中之岛美术馆」或梅田逛街，累了随时回酒店睡——把这一天当成机动日，不用排满。</li>
+    <li><b>12/18 是影城一整天：</b>8:30 开门，7:10 从酒店出发、8:00 前停好车排队，一进门就抽超级任天堂世界的整理券，玩到 16:30 看巡游、17:40 回酒店放车，晚上再去桃太郎和道顿堀。门票必须提前买指定日期电子票，现场窗口常常不开；圣诞档 12 月人多，快速通行券建议一起买。</li>
+    <li><b>西芳寺要提前抢：</b>苔寺是全程唯一「不预约进不去」的地方——在线申请从参拜日 2 个月前开放、前一天 23:59 截止，参拜冥加料 4,000 日元/人起，须在本堂抄完经才进庭园，全程约 1 小时。名额少、时段固定，12/22 上午这一段越早订越好；寺内没有停车场，需停周边投币停车场再走 5–10 分钟。</li>
+    <li><b>胜尾寺没排进去了：</b>原本 12/18 上午的胜尾寺被影城顶掉了。它是箕面山里的寺院（达摩满地、入山料 500 日元、有免费停车场、8:00 开门），如果哪天想补，只能挤 12/24 早上——但那天要赶 15:40 的飞机，不划算。留到下次。</li>
+    <li><b>买牛仔别洗：</b>桃太郎是特浓蓝，头半年翻面冷水、阴干，掉色才好看；新裤坐下时垫一下，浅色沙发和车座容易被染。尺码偏小、裤长一律 34 英寸，必须现场改。</li>
+    <li><b>红叶已经过了：</b>京都红叶季基本在 12 月上旬收尾，夜枫点灯（高台寺、东寺等）大多 12 月中旬前结束。12 月下旬看的是枯山水、石垣、町家和年末氛围，别抱着赏枫的预期排。</li>
+    <li><b>天气：</b>京都 12 月下旬白天 8–10℃、清晨常在 1–3℃，大阪略暖一点；早晚温差大，羽绒 + 薄针织最实用，神社石阶多，穿防滑的鞋。</li>
+    <li><b>天黑早：</b>12 月下旬京都 16:50 左右就日落，17:00 天已经黑了。每天最后一个点尽量排在 15:30 前，之后转室内或回旅馆。</li>
+    <li><b>料理旅馆的节奏：</b>俵屋、菊水都是含两餐的旅馆，晚餐通常 18:00–18:30 开席。入住时确认时间，别排到晚上 19:00 才回馆。</li>
+    <li><b>12 月下旬人比想象多：</b>日本年末年始假期从 12/28 起，但 12/20 之后京都的旅馆已经很紧。最后两晚住宿越早订越好。</li>
+    <li><b>自驾靠左行驶：</b>日本是左舵左行，转弯、上高速出口都跟国内相反；第一天提车后先在机场附近空场练 10 分钟再上路。红绿灯和路口规则（黄灯要停、右转箭头、止まれ必停、闪烁信号）见上面的 <a class="pin" href="#rules">交规与红绿灯</a>，这十条比路况更值得提前记一遍。</li>
+    <li><b>停车是最大的麻烦：</b>大阪市中心一晚 2000–3000 日元，京都中心区路窄、单行道多，麸屋町通这类小巷奇骏根本进不去。行程里已经把车安排成「郊区开、市区停」，别想着开到景点门口。逐日的停车场、费用和进出方式见上面的 <a class="pin" href="#parking">停车安排</a>。</li>
+    <li><b>高速与 ETC：</b>提车时确认 ETC 卡随车，否则每次过闸都要停车付现金；大阪 → 京都走名神约 1500 日元，京都 → 关西机场走阪神高速约 2500 日元。</li>
+    <li><b>加油：</b>还车前加满（满油还车是最常见的条款），日本加油站多为自助，认「レギュラー（普通汽油）」红色油枪。</li>
+    <li><b>驾照（已备齐）：</b>持香港驾照 + 1949 年日内瓦公约版 IDP 即可在日本合法租车，这是最顺的组合。柜台要三样：香港驾照实体卡、IDP、护照。IDP 签发后 1 年内有效，确认签发日能覆盖 12/24 还车；IDP 必须带纸质原件，不能只给手机照片；香港驾照本身不需要另外办 JAF 日文翻译件。</li>
+    <li><b>两个最容易扣分的动作：</b>一是黄灯抢行——日本黄灯原则上要停，只有已贴近停止线、无法安全停下才允许通过；二是「止まれ」标志没停稳就滑过去，京都、大阪老街区小巷口这种标志极多，罚款约 7,000 日元、扣 2 分。</li>
+    <li><b>右转别死等：</b>主灯红了但绿色右转箭头亮起时可以转，这是日本路口的专属通行时段；反过来没有箭头就绝对不能动，对向没车也不行。</li>
+    <li><b>12 月路况：</b>京都市区基本不下雪，但往北（比叡山、贵船、美山）会结冰；本行程没排山区，雪胎按车行建议确认即可。</li>
+    <li><b>退税：</b>关西机场 12 月下旬退税柜台会排队，建议提前 3 小时到；大额商品记得随身带，别托运。</li>
+    <li><b>分享提醒：</b>这份行程的链接谁都能打开，不想被看到的内容（比如房间号、确认号）自己先删掉。</li>
+   </ul>
+  </div>
+ </section>
+
+ <footer>Travel Book · 大阪 · 京都 八日 · 2 人行</footer>
+</div>
+
+<script>
+// 跨设备/跨好友共享待办（可选）：只要 supabaseUrl / supabaseAnonKey 还是空字符串，
+// 下面的同步代码就不会真的发起连接，页面会一直安全地停留在本机 localStorage 模式——
+// 所以 enabled 默认就是 true 也没关系，不用等确认要用同步才去改它。
+// 想让不同的朋友打开同一个链接、互相加待办、互相看到对方的勾选和编辑，按
+// SKILL.md「可选：跨设备待办同步」配一个免费 Supabase 项目，把下面 supabaseUrl /
+// supabaseAnonKey / tripId 三项填好就行，不用改别的代码。
+// enabled 留着是为了需要时能一键强制关闭同步（比如调试、或者想临时切回纯本地模式）。
+var SYNC = {
+ enabled: true,
+ supabaseUrl: '',    // 例如 https://xxxx.supabase.co
+ supabaseAnonKey: '',  // Supabase 项目的 anon public key（公开可嵌入前端，靠 RLS 策略控权限)
+ tripId: 'my-trip'   // 同一次旅行的所有人要填同一个 tripId 才会同步到一起；建议用不容易被猜到的字符串
+};
+
+(function(){
+ /* ============ 待办清单 ============ */
+ var KEY='travelBook.osaka-kyoto-2026-12.v1'; // 这次旅行的唯一 key，避免多趟旅行互相覆盖
+ var saved={};
+ try{ saved=JSON.parse(localStorage.getItem(KEY))||{}; }catch(e){}
+ var presetItems=[].slice.call(document.querySelectorAll('.todo[data-id]'));
+ var customListEl=document.getElementById('todoCustomList');
+ var todoForm=document.getElementById('todoForm');
+ var todoInput=document.getElementById('todoInput');
+ var syncNote=document.getElementById('todoSyncNote');
+ var sync=null; // 同步就绪后指向下面的 sync 对象；未开启/加载失败时保持 null，退回本地模式
+
+ function isLocked(el){ return el.dataset.locked==='1'; }
+ function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g, function(c){
+   return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+ }
+
+ function localStateOf(el){
+  if(isLocked(el)) return true;
+  var id=el.dataset.id;
+  return id in saved ? !!saved[id] : false;
+ }
+ function localPersist(){ try{ localStorage.setItem(KEY, JSON.stringify(saved)); }catch(e){} }
+
+ function renderPreset(){
+  var done=0;
+  presetItems.forEach(function(el){
+   var on = sync ? sync.getPreset(el.dataset.id, isLocked(el)) : localStateOf(el);
+   el.classList.toggle('done', on);
+   if(on) done++;
+  });
+  return done;
+ }
+ function renderCustom(){
+  var list = sync ? sync.customItems() : [];
+  customListEl.innerHTML='';
+  list.forEach(function(item){
+   var row=document.createElement('div');
+   row.className='todo custom'+(item.done?' done':'');
+   row.innerHTML =
+    '<button class="box" type="button" aria-label="勾选"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></button>'+
+    '<div class="body"><div class="name" contenteditable="true" spellcheck="false">'+escapeHtml(item.text||'')+'</div></div>'+
+    '<button class="del" type="button" aria-label="删除">✕</button>';
+   row.querySelector('.box').addEventListener('click', function(){ sync.toggleCustom(item.id, !item.done); });
+   row.querySelector('.del').addEventListener('click', function(){ sync.deleteCustom(item.id); });
+   row.querySelector('.name').addEventListener('blur', function(e){
+    var text=e.target.textContent.trim();
+    if(text && text!==item.text) sync.editCustom(item.id, text);
+   });
+   customListEl.appendChild(row);
+  });
+ }
+ function render(){
+  var presetDone=renderPreset();
+  renderCustom();
+  var customList = sync ? sync.customItems() : [];
+  var customDone = customList.filter(function(i){ return i.done; }).length;
+  var total = presetItems.length + customList.length;
+  var done = presetDone + customDone;
+  document.getElementById('progNum').textContent=done+'/'+total;
+  document.getElementById('progBar').style.width=(total? Math.round(done/total*100) : 0)+'%';
+ }
+
+ presetItems.forEach(function(el){
+  if(isLocked(el)) return;
+  el.querySelector('.box').addEventListener('click', function(){
+   if(sync){ sync.togglePreset(el.dataset.id); return; }
+   var id=el.dataset.id;
+   saved[id]=!localStateOf(el);
+   localPersist(); render();
+  });
+ });
+
+ todoForm.addEventListener('submit', function(e){
+  e.preventDefault();
+  var text=todoInput.value.trim();
+  if(!text) return;
+  todoInput.value='';
+  if(sync){ sync.addCustom(text); }
+  else{ syncNote.textContent='跨设备同步未开启，没法添加这部分待办——先按 SKILL.md 配好同步，或者直接把这条加进上面固定的待办列表里。'; }
+ });
+
+ render();
+
+ /* ---- 同步初始化：只有配置齐全才会真正连 Supabase，否则维持纯本地模式 ---- */
+ if(SYNC.enabled && SYNC.supabaseUrl && SYNC.supabaseAnonKey){
+  var script=document.createElement('script');
+  script.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js';
+  script.onload=function(){
+   try{
+    var client=window.supabase.createClient(SYNC.supabaseUrl, SYNC.supabaseAnonKey);
+    var rows={}; // id -> row
+
+    function presetRowId(presetId){ return 'preset:'+presetId; }
+    function applyRow(row){ if(row.trip_id===SYNC.tripId) rows[row.id]=row; }
+    function removeRow(id){ delete rows[id]; }
+
+    sync={
+     getPreset:function(presetId, locked){
+      if(locked) return true;
+      var row=rows[presetRowId(presetId)];
+      return row ? !!row.done : false;
+     },
+     togglePreset:function(presetId){
+      var id=presetRowId(presetId);
+      var cur=rows[id] ? !!rows[id].done : false;
+      client.from('todo_items').upsert({id:id, trip_id:SYNC.tripId, kind:'preset', done:!cur, updated_at:new Date().toISOString()})
+       .then(function(res){ if(res.error) console.warn('同步失败', res.error); });
+     },
+     customItems:function(){
+      return Object.keys(rows).map(function(k){ return rows[k]; })
+       .filter(function(r){ return r.kind==='custom'; })
+       .sort(function(a,b){ return (a.created_at||'') < (b.created_at||'') ? -1 : 1; });
+     },
+     addCustom:function(text){
+      var id='custom:'+Date.now()+':'+Math.random().toString(36).slice(2,8);
+      client.from('todo_items').insert({id:id, trip_id:SYNC.tripId, kind:'custom', text:text, done:false})
+       .then(function(res){ if(res.error) console.warn('添加失败', res.error); });
+     },
+     toggleCustom:function(id, done){
+      client.from('todo_items').update({done:done, updated_at:new Date().toISOString()}).eq('id', id)
+       .then(function(res){ if(res.error) console.warn('更新失败', res.error); });
+     },
+     editCustom:function(id, text){
+      client.from('todo_items').update({text:text, updated_at:new Date().toISOString()}).eq('id', id)
+       .then(function(res){ if(res.error) console.warn('编辑失败', res.error); });
+     },
+     deleteCustom:function(id){
+      client.from('todo_items').delete().eq('id', id)
+       .then(function(res){ if(res.error) console.warn('删除失败', res.error); });
+     }
+    };
+
+    client.from('todo_items').select('*').eq('trip_id', SYNC.tripId).then(function(res){
+     if(res.error){ console.warn('读取待办失败，回退本地模式', res.error); sync=null; render(); return; }
+     (res.data||[]).forEach(applyRow);
+     syncNote.classList.remove('off');
+     syncNote.textContent='✓ 已开启跨设备同步 · 大家在这个链接下加的待办会互相同步';
+     render();
+    });
+
+    client.channel('todo-items-'+SYNC.tripId)
+     .on('postgres_changes', {event:'*', schema:'public', table:'todo_items', filter:'trip_id=eq.'+SYNC.tripId}, function(payload){
+      if(payload.eventType==='DELETE'){ removeRow(payload.old.id); } else { applyRow(payload.new); }
+      render();
+     })
+     .subscribe();
+   }catch(err){
+    console.warn('同步初始化失败，回退到本地模式', err);
+    sync=null; render();
+   }
+  };
+  script.onerror=function(){ console.warn('Supabase 脚本加载失败，回退到本地模式'); };
+  document.head.appendChild(script);
+ }
+
+ /* ============ 每日地图手风琴：点开才加载 iframe ============ */
+ document.querySelectorAll('.dm-toggle').forEach(function(btn){
+  btn.addEventListener('click', function(){
+   var frame=btn.closest('.daymap').querySelector('.dm-frame');
+   if(frame.querySelector('iframe')) { frame.innerHTML=''; return; }
+   var iframe=document.createElement('iframe');
+   iframe.src=btn.dataset.src; iframe.loading='lazy';
+   frame.innerHTML=''; frame.appendChild(iframe);
+  });
+ });
+
+ /* ============ 地点简介展开 ============ */
+ document.querySelectorAll('.info-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+   var panel=document.getElementById(btn.dataset.target);
+   if(!panel) return;
+   var open=panel.hasAttribute('hidden');
+   if(open){ panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden',''); }
+   btn.setAttribute('aria-expanded', open ? 'true':'false');
+  });
+ });
+
+ /* ============ 每日行程卡折叠 ============ */
+ document.querySelectorAll('.card.day .day-head').forEach(function(head){
+  head.addEventListener('click', function(){
+   head.closest('.card.day').classList.toggle('collapsed');
+  });
+ });
+
+ /* ============ NOW 卡片：自动倒计时到下一个行程事件 ============ */
+ // 把这次旅行的关键节点按时间顺序填进 EVENTS；t 必须带时区偏移（当地时区），
+ // 否则跨时区打开页面时间会算错。全部结束后显示收尾语。
+ var EVENTS=[
+  {t:'2026-12-17T09:40:00+08:00', title:'CZ389 广州白云 ✈ 大阪关西', meta:'T2 出发 · 建议 07:30 前到机场 · 14:10 抵达 KIX'},
+  {t:'2026-12-17T15:20:00+09:00', title:'Bekobe 提车 · 日产奇骏', meta:'关西机场店 · 核对车况、ETC、雪胎'},
+  {t:'2026-12-17T17:40:00+09:00', title:'入住 大阪 柏典', meta:'自驾约 50 分钟 · 先确认酒店停车位'},
+  {t:'2026-12-18T08:00:00+09:00', title:'环球影城 USJ 停车 · 排队', meta:'自驾约 40 分钟 · 官方停车场 3,000 日元/日'},
+  {t:'2026-12-18T08:30:00+09:00', title:'USJ 入园 · 抽任天堂整理券', meta:'8:30 开门 · 先冲超级任天堂世界'},
+  {t:'2026-12-18T18:30:00+09:00', title:'桃太郎 JEANS 大阪店', meta:'北堀江 · 20:00 关门 · 可现场改裤长'},
+  {t:'2026-12-19T07:50:00+09:00', title:'退房 · 出发去吉卜力公园', meta:'10:00 到停车场 · 中途養老 SA 休息 15 分'},
+  {t:'2026-12-19T10:20:00+09:00', title:'吉卜力的大仓库 入场', meta:'票面 10:00–11:00 · 11:00 前必须进闸'},
+  {t:'2026-12-19T17:35:00+09:00', title:'草津 PA 休息 · 只上厕所', meta:'18:15 到京都麸屋町停车 · 19:15 怀石晚餐'},
+  {t:'2026-12-19T18:40:00+09:00', title:'入住 俵屋旅馆', meta:'18:20 停车 · 晚餐 19:15'},
+  {t:'2026-12-20T09:30:00+09:00', title:'清水寺', meta:'东山一线 · 打车去，车留在停车场'},
+  {t:'2026-12-21T10:30:00+09:00', title:'换旅馆：南禅寺 菊水', meta:'自驾 15 分钟带行李 · 顺路哲学之道、银阁寺'},
+  {t:'2026-12-22T10:00:00+09:00', title:'西芳寺（苔寺）', meta:'抄经 + 庭园约 1 小时 · 须提前在线预约'},
+  {t:'2026-12-22T16:30:00+09:00', title:'岚山 → 大阪 · 回柏典连住两晚', meta:'自驾约 50 分钟 · 避开晚高峰'},
+  {t:'2026-12-23T10:30:00+09:00', title:'大阪生活今昔馆', meta:'天神橋筋六丁目 · 地铁 20 分钟 · 门票 600 日元'},
+  {t:'2026-12-23T14:00:00+09:00', title:'天然温泉 浪速之汤', meta:'泡汤 · 平日 750 日元 · 露天池 + 桑拿'},
+  {t:'2026-12-23T18:00:00+09:00', title:'新世界 · 通天阁 串炸晚饭', meta:'地铁 20 分钟 · 串炸酱汁只能蘸一次'},
+  {t:'2026-12-24T12:40:00+09:00', title:'宇治 → 关西机场 还车', meta:'CZ390 15:40 起飞 · 14:20 还车 · 15:00 到 T1'},
+  {t:'2026-12-24T15:40:00+09:00', title:'CZ390 关西 ✈ 广州白云', meta:'KIX T1 → CAN T2 · 飞行约 4 小时 10 分'}
+];
+ var TRIP_END=new Date(EVENTS[EVENTS.length-1].t).getTime();
+
+ function nextEvent(now){
+  for(var i=0;i<EVENTS.length;i++){
+   if(new Date(EVENTS[i].t).getTime() > now) return EVENTS[i];
+  }
+  return null;
+ }
+ function pad(n){ return String(n).padStart(2,'0'); }
+ function tick(){
+  var now=Date.now();
+  var ev=nextEvent(now);
+  if(!ev){
+   document.getElementById('nowTitle').textContent='旅程已结束';
+   document.getElementById('nowMeta').textContent='期待下一次出发';
+   document.getElementById('nowCd').textContent='🎉';
+   return;
+  }
+  document.getElementById('nowTitle').textContent=ev.title;
+  document.getElementById('nowMeta').textContent=ev.meta||'';
+  var diff=Math.max(0, new Date(ev.t).getTime()-now);
+  var s=Math.floor(diff/1000);
+  var d=Math.floor(s/86400); s-=d*86400;
+  var h=Math.floor(s/3600); s-=h*3600;
+  var m=Math.floor(s/60); s-=m*60;
+  var out = d>0 ? (d+'天 '+pad(h)+':'+pad(m)+':'+pad(s)+' 后') : (pad(h)+':'+pad(m)+':'+pad(s)+' 后');
+  document.getElementById('nowCd').textContent=out;
+ }
+ tick(); setInterval(tick, 1000);
+
+ // 当前待办 = 清单里第一条未勾选项（读的是待办 IIFE 渲染完之后的 .done class，不用关心是本地模式还是同步模式）
+ var firstOpen=[].slice.call(document.querySelectorAll('.todo[data-id]:not(.done)'))[0];
+ document.getElementById('nowTodo').querySelector('b').textContent=
+  firstOpen ? firstOpen.querySelector('.name').textContent : '全部完成 🎉';
+})();
+</script>
+
+</body>
+</html>
