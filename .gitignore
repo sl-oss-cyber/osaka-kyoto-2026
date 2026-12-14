@@ -1,7 +1,9 @@
 *.bak
 *.bak.html
 preview-*.png
-shot.js
 shot.py
+shot.js
 __pycache__
 .DS_Store
+ZIP_EXCLUDE.txt
+*.zip

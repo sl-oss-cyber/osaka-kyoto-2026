@@ -4,7 +4,7 @@
 
 ## 打开方式
 
-直接用浏览器打开 `index.html`，或把文件放到任何静态托管服务（GitHub Pages、Netlify、Vercel、对象存储 CDN 等）。
+直接用浏览器打开 `index.html`，或把文件放到任何静态托管服务（GitHub Pages、Netlify、Vercel、Cloudflare Pages、对象存储 CDN 等）。
 
 ```bash
 # 本地预览
@@ -15,9 +15,10 @@ python3 -m http.server 8000
 ## 文件说明
 
 - `index.html` —— 完整旅行手册（页面、样式、脚本、数据全部自包含）
-- `osaka-kyoto-hero-dark.png` / `osaka-kyoto-hero-light.png` —— 首页深色/浅色模式插画
+- `osaka-kyoto-hero-dark.png` —— 首页深色模式插画
 - `osaka-kyoto-8d-dark.png` / `osaka-kyoto-8d-light.png` —— 行程总览地图
 - `osaka-kyoto-map-light.png` —— 备用总览地图
+- `DEPLOY.md` —— GitHub Pages 部署说明（含私有口令方案）
 
 ## 关键交互
 
@@ -25,6 +26,7 @@ python3 -m http.server 8000
 - **每日行程卡**：可折叠/展开，内置 Google 地图路线按钮与地点简介。
 - **待办清单**：勾选状态保存在浏览器 localStorage，默认本地模式；如需跨设备同步，可在 JS 内填入 Supabase 配置。
 - **地点导航**：所有 `.pin` / `.dm-go` 链接都会跳转到 Google Maps 搜索或导航。
+- **访问口令（可选）**：页面顶部自带前端门禁，可设定口令后只把链接和口令发给特定的人。
 
 ## 最近一次更新（2026-12-14）
 
@@ -32,4 +34,4 @@ python3 -m http.server 8000
 - 线香采购章节：松荣堂 + 鸠居堂营业时间已按官网核实，含路线 A/B 与兜底停车场。
 - 停车章节：12/20 单独说明为什么不开车、怎么停、费用估算。
 - 全程停车 + 12/20 打车预算合计约 21,500–26,000 日元。
-
+- 新增可选访问口令，方便私人链接分享给特定的人。
